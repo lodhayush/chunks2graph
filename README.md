@@ -241,11 +241,13 @@ This project builds on the **Doc2Graph** line of document-graph representation a
   year      = {2022}
 }
 
-@misc{doc2graphformer,
-  title        = {Doc2GraphFormer},
-  author       = {Biswas, Sanket and others},
-  howpublished = {\url{https://github.com/biswassanket/doc2graphformer}},
-  note         = {Prior work providing the document graphs; update with the official citation}
+@inproceedings{mazumder2025doc2graphformer,
+  title={Doc2GraphFormer: Bridging Structured Graph Learning with Transformer Attention for Efficient Document Understanding},
+  author={Mazumder, Souparni and Biswas, Sanket and Pal, Aniket and Das, Alloy and Pal, Umapada and Llad{\'o}s, Josep},
+  booktitle={International Conference on Document Analysis and Recognition},
+  pages={506--522},
+  year={2025},
+  organization={Springer}
 }
 ```
 
@@ -260,7 +262,6 @@ This project builds on the **Doc2Graph** line of document-graph representation a
   booktitle = {International Conference on Document Analysis and Recognition (ICDAR)},
   year      = {2026},
   publisher = {Springer},
-  note      = {To appear}
 }
 ```
 

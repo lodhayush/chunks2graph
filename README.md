@@ -15,7 +15,7 @@ Official code for the paper **"From Chunks to Graphs: Training-Free Multimodal L
 
 Multimodal late-interaction retrievers (ColPali, ColQwen) find the right *page* but not the right *field*. A page contains many visually similar candidates (dates, totals, reference numbers), so the generator is still forced to hunt through a noisy context.
 
-We **shift retrieval from flat chunks to structure-aware subgraphs**. Using Doc2Graph-style key–value graphs, we build multi-vector embeddings for document subgraphs and run **late interaction** between query embeddings and graph-aligned units, optionally **fused with visual patch embeddings**. This localizes evidence at the field level, is **completely training-free**, and consistently beats flat retrieval — lifting evidence Recall@1 from **0.04 (flat)** to **0.53** on FUNSD.
+We **shift retrieval from flat chunks to structure-aware subgraphs**. Using Doc2Graph-style key–value graphs, we build multi-vector embeddings for document subgraphs and run **late interaction** between query embeddings and graph-aligned units, optionally **fused with visual patch embeddings**. This localizes evidence at the field level, is **completely training-free**, and consistently beats flat retrieval — lifting evidence Recall@1 from **0.04 (flat)** to **0.55** on FUNSD.
 
 ---
 
@@ -181,24 +181,73 @@ python figure_builder.py                   # retrieval comparison figures
 
 ## Results
 
-Evidence **Recall@K** on the FUNSD **test** split (48 valid docs, 1103 queries):
+Following the paper, every configuration is evaluated over **two graph sources**:
 
-| Method                                    |   R@1  |   R@3  |   R@5  |
-|-------------------------------------------|:------:|:------:|:------:|
-| Flat (OCR / chunk baseline)               | 0.0399 | 0.0716 | 0.0771 |
-| ColPali v1.2 + Graph (text)               | 0.3155 | 0.4325 | 0.5231 |
-| ColPali v1.3 + Graph (text)               | 0.3345 | 0.4569 | 0.5367 |
-| ColQwen2 + Graph (text)                   | 0.3672 | 0.5213 | 0.5721 |
-| ColQwen2.5 + Graph (text)                 | 0.3844 | 0.4905 | 0.5349 |
-| ColPali v1.2 + **Visual+Graph** (α=0.5)   | 0.5322 | 0.5848 | 0.5984 |
-| **ColPali v1.3 + Visual+Graph** (α=0.5)   | **0.5313** | **0.5884** | **0.6038** |
-| ColQwen2 + Visual+Graph (α=0.5)           | 0.5131 | 0.5739 | 0.5956 |
-| ColQwen2.5 + Visual+Graph (α=0.5)         | 0.5249 | 0.5820 | 0.6002 |
-| _Graph GT (structure upper bound)_        | _0.5367_ | _0.5857_ | _0.5929_ |
+- **Ground-truth (GT) graphs** — built directly from FUNSD JSON annotations by `funsd_graph_builder.py`. **Reproducible from this repo** via `run_all.py`.
+- **Doc2GraphFormer graphs** — produced by the prior-work [`doc2graphformer`](https://github.com/biswassanket/doc2graphformer) pipeline (see [Relation to prior work](#relation-to-prior-work)). Reproducing these requires graphs from that repository.
 
-Flat chunk retrieval almost never localizes the right field (R@1 ≈ 0.04). Adding graph structure lifts R@1 by **+0.50**, and the visual ⊕ graph fusion **matches or exceeds the ground-truth graph upper bound** at higher K — all without any training. Additional metrics (ANLS, NDCG@5, MRR) are produced by `compute_metrics.py` and stored in `outputs/tables/metrics_complete.json`.
+Evidence **Recall@K** on the FUNSD **test** split (48 valid docs, 1103 queries).
+
+### Ground-truth graphs — reproducible here
+
+| Method                                     |   R@1  |   R@3  |   R@5  |
+|--------------------------------------------|:------:|:------:|:------:|
+| Flat (OCR / chunk baseline)                | 0.0383 | 0.0699 | 0.0757 |
+| ColPali v1.2 + Graph (text)                | 0.3247 | 0.4416 | 0.5364 |
+| ColPali v1.3 + Graph (text)                | 0.3477 | 0.4665 | 0.5517 |
+| ColQwen2 + Graph (text)                    | 0.3831 | 0.5383 | 0.5881 |
+| ColQwen2.5 + Graph (text)                  | 0.3879 | 0.5029 | 0.5489 |
+| ColPali v1.2 + Visual+Graph (α=0.5)        | 0.5527 | 0.6102 | 0.6207 |
+| **ColPali v1.3 + Visual+Graph** (α=0.5)    | **0.5508** | **0.6149** | **0.6274** |
+| ColQwen2 + Visual+Graph (α=0.5)            | 0.5326 | 0.5967 | 0.6178 |
+| ColQwen2.5 + Visual+Graph (α=0.5)          | 0.5460 | 0.6044 | 0.6245 |
+| _Graph traversal (structural upper bound)_ | _0.5594_ | _0.6092_ | _0.6178_ |
+
+### Doc2GraphFormer graphs — requires the doc2graphformer repo
+
+| Method                                     |   R@1  |   R@3  |   R@5  |
+|--------------------------------------------|:------:|:------:|:------:|
+| Flat (OCR / chunk baseline)                | 0.0399 | 0.0716 | 0.0771 |
+| ColPali v1.2 + Graph (text)                | 0.3155 | 0.4325 | 0.5231 |
+| ColPali v1.3 + Graph (text)                | 0.3345 | 0.4569 | 0.5367 |
+| ColQwen2 + Graph (text)                    | 0.3672 | 0.5213 | 0.5721 |
+| ColQwen2.5 + Graph (text)                  | 0.3844 | 0.4905 | 0.5349 |
+| ColPali v1.2 + Visual+Graph (α=0.5)        | 0.5322 | 0.5848 | 0.5984 |
+| ColPali v1.3 + Visual+Graph (α=0.5)        | 0.5313 | 0.5884 | 0.6038 |
+| ColQwen2 + Visual+Graph (α=0.5)            | 0.5131 | 0.5739 | 0.5956 |
+| ColQwen2.5 + Visual+Graph (α=0.5)          | 0.5249 | 0.5820 | 0.6002 |
+| _Graph traversal (structural upper bound)_ | _0.5367_ | _0.5857_ | _0.5929_ |
+
+Flat chunk retrieval almost never localizes the right field (R@1 ≈ 0.04). Adding graph structure lifts R@1 by roughly **+0.50**, and fusing visual patch similarity with the graph structure (α=0.5) gives the strongest results across every backbone — under **both** graph sources, without any training. Per-source aggregates live in `outputs/tables/metrics_complete.json` (Doc2GraphFormer) and `outputs/tables_gt/metrics_complete.json` (ground-truth), each with additional metrics (ANLS, NDCG@5, MRR).
 
 ---
+
+## Relation to prior work
+
+This project builds on the **Doc2Graph** line of document-graph representation and is the retrieval counterpart to the [`doc2graphformer`](https://github.com/biswassanket/doc2graphformer) codebase:
+
+- **Doc2Graph** — a task-agnostic document-understanding framework based on graph neural networks.
+- **Doc2GraphFormer** — graph reasoning integrated with transformer attention; it produces the document graphs that this pipeline uses as a structural index. Code: <https://github.com/biswassanket/doc2graphformer>
+
+**How the two repositories divide the pipeline:** `doc2graphformer` generates the document graphs and node embeddings; **this** repository constructs the ground-truth FUNSD graphs and performs the training-free multimodal subgraph retrieval and visual fusion on top of either graph source. The ground-truth-graph results are reproducible here directly; the Doc2GraphFormer-graph results require graphs from the `doc2graphformer` repository.
+
+```bibtex
+@inproceedings{gemelli2022doc2graph,
+  title     = {Doc2Graph: A Task Agnostic Document Understanding Framework
+               Based on Graph Neural Networks},
+  author    = {Gemelli, Andrea and Biswas, Sanket and Vivoli, Enrico
+               and Llad{\'o}s, Josep and Marinai, Simone},
+  booktitle = {European Conference on Computer Vision (ECCV) Workshops},
+  year      = {2022}
+}
+
+@misc{doc2graphformer,
+  title        = {Doc2GraphFormer},
+  author       = {Biswas, Sanket and others},
+  howpublished = {\url{https://github.com/biswassanket/doc2graphformer}},
+  note         = {Prior work providing the document graphs; update with the official citation}
+}
+```
 
 ## Citation
 

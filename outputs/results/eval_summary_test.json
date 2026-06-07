@@ -1,0 +1,11 @@
+{
+  "split": "test",
+  "num_docs": 50,
+  "valid_docs": 48,
+  "total_queries": 1103,
+  "results": {
+    "recall@1": 0.5367,
+    "recall@3": 0.5857,
+    "recall@5": 0.5929
+  }
+}

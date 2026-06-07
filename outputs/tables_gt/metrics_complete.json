@@ -1,0 +1,82 @@
+[
+  {
+    "method": "ColPali v1.2  + Graph",
+    "total_queries": 1044,
+    "recall@1": 0.3247,
+    "recall@3": 0.4416,
+    "recall@5": 0.5364,
+    "anls": 0.3247,
+    "ndcg@5": 0.4279,
+    "mrr": 0.3925
+  },
+  {
+    "method": "ColPali v1.3  + Graph",
+    "total_queries": 1044,
+    "recall@1": 0.3477,
+    "recall@3": 0.4665,
+    "recall@5": 0.5517,
+    "anls": 0.3477,
+    "ndcg@5": 0.4481,
+    "mrr": 0.4142
+  },
+  {
+    "method": "ColQwen2 v1.0 + Graph",
+    "total_queries": 1044,
+    "recall@1": 0.3831,
+    "recall@3": 0.5383,
+    "recall@5": 0.5881,
+    "anls": 0.3831,
+    "ndcg@5": 0.4892,
+    "mrr": 0.4563
+  },
+  {
+    "method": "ColQwen2.5    + Graph",
+    "total_queries": 1044,
+    "recall@1": 0.3879,
+    "recall@3": 0.5029,
+    "recall@5": 0.5489,
+    "anls": 0.3879,
+    "ndcg@5": 0.4702,
+    "mrr": 0.4441
+  },
+  {
+    "method": "ColPali v1.2  + Visual+Graph (\u03b1=0.5)",
+    "total_queries": 1044,
+    "recall@1": 0.5527,
+    "recall@3": 0.6102,
+    "recall@5": 0.6207,
+    "anls": 0.5527,
+    "ndcg@5": 0.5888,
+    "mrr": 0.578
+  },
+  {
+    "method": "ColPali v1.3 + Visual+Graph (\u03b1=0.5)",
+    "total_queries": 1044,
+    "recall@1": 0.5508,
+    "recall@3": 0.6149,
+    "recall@5": 0.6274,
+    "anls": 0.5508,
+    "ndcg@5": 0.5913,
+    "mrr": 0.5792
+  },
+  {
+    "method": "ColQwen2 + Visual+Graph (\u03b1=0.5)",
+    "total_queries": 1044,
+    "recall@1": 0.5326,
+    "recall@3": 0.5967,
+    "recall@5": 0.6178,
+    "anls": 0.5326,
+    "ndcg@5": 0.5766,
+    "mrr": 0.5629
+  },
+  {
+    "method": "ColQwen2.5 + Visual+Graph (\u03b1=0.5)",
+    "total_queries": 1044,
+    "recall@1": 0.546,
+    "recall@3": 0.6044,
+    "recall@5": 0.6245,
+    "anls": 0.546,
+    "ndcg@5": 0.5865,
+    "mrr": 0.5738
+  }
+]

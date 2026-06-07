@@ -1,0 +1,14 @@
+{
+  "method": "colpali_graph_colqwen2.5",
+  "split": "test",
+  "model": "colqwen2.5",
+  "num_docs": 50,
+  "cached_docs": 50,
+  "total_queries": 1044,
+  "top_k_pages": 5,
+  "results": {
+    "recall@1": 0.3879,
+    "recall@3": 0.5029,
+    "recall@5": 0.5489
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "visual_graph_colqwen2.5",
+  "split": "test",
+  "model": "colqwen2.5",
+  "alpha": 0.4,
+  "total_queries": 1044,
+  "unique_query_embeds": 410,
+  "failed_docs": [],
+  "results": {
+    "recall@1": 0.546,
+    "recall@3": 0.6044,
+    "recall@5": 0.6245
+  }
+}

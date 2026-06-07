@@ -1,0 +1,12 @@
+{
+  "split": "test",
+  "method": "flat_baseline",
+  "num_docs": 50,
+  "valid_docs": 48,
+  "total_queries": 1103,
+  "results": {
+    "recall@1": 0.0399,
+    "recall@3": 0.0716,
+    "recall@5": 0.0771
+  }
+}

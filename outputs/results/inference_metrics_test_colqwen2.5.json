@@ -1,0 +1,58 @@
+{
+  "model": "colqwen2.5",
+  "split": "test",
+  "num_pages": 50,
+  "num_queries": 1103,
+  "cache_build_sec": 222.91,
+  "page_embedding": {
+    "n": 50,
+    "mean_ms": 4282.99,
+    "median_ms": 4281.29,
+    "std_ms": 42.45,
+    "min_ms": 4177.42,
+    "max_ms": 4351.96,
+    "p95_ms": 4348.26,
+    "p99_ms": 4351.96,
+    "throughput_pages_per_sec": 0.23
+  },
+  "query_embedding": {
+    "n": 1103,
+    "mean_ms": 299.64,
+    "median_ms": 299.4,
+    "std_ms": 1.45,
+    "min_ms": 296.63,
+    "max_ms": 308.58,
+    "p95_ms": 302.43,
+    "p99_ms": 304.02,
+    "throughput_queries_per_sec": 3.34
+  },
+  "retrieval_cached": {
+    "n": 1103,
+    "mean_ms": 339.66,
+    "median_ms": 325.8,
+    "std_ms": 57.76,
+    "min_ms": 320.36,
+    "max_ms": 980.12,
+    "p95_ms": 391.61,
+    "p99_ms": 572.57,
+    "rps": 2.94,
+    "num_pages_in_index": 50,
+    "scoring_mode": "per_doc"
+  },
+  "end_to_end": {
+    "n": 1103,
+    "mean_ms": 349.61,
+    "median_ms": 345.1,
+    "std_ms": 22.59,
+    "min_ms": 337.06,
+    "max_ms": 767.9,
+    "p95_ms": 364.71,
+    "p99_ms": 373.69,
+    "rps": 2.86,
+    "retrieval_mean_ms": 334.93,
+    "graph_traversal_mean_ms": 14.68,
+    "retrieval_pct": 95.8,
+    "graph_pct": 4.2,
+    "scoring_mode": "per_doc"
+  }
+}

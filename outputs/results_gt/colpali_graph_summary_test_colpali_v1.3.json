@@ -1,0 +1,14 @@
+{
+  "method": "colpali_graph_colpali_v1.3",
+  "split": "test",
+  "model": "colpali_v1.3",
+  "num_docs": 50,
+  "cached_docs": 50,
+  "total_queries": 1044,
+  "top_k_pages": 5,
+  "results": {
+    "recall@1": 0.3477,
+    "recall@3": 0.4665,
+    "recall@5": 0.5517
+  }
+}

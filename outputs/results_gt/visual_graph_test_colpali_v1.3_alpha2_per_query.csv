@@ -1,0 +1,1045 @@
+doc_id,query,target,top_text_score,top_visual_score,top_combined,alpha,hit@1,hit@3,hit@5
+82092117,What is the TO?,George Baroody,1.0,0.873,0.9746,0.2,True,True,True
+82092117,What is the DATE?,12 /10 /98,1.0,0.8887,0.9777,0.2,True,True,True
+82092117,What is the NUMBER OF PAGES INCLUDING COVER SHEET?,3,1.0,0.8496,0.9699,0.2,True,True,True
+82092117,What is the Fax?,614 -466 -5087,1.0,0.8008,0.9602,0.2,False,True,True
+82092117,What is the NOTE?,THIS MESSAGE IS INTENDED ONLY FOR THE USE OF THE INDIVIDUAL OR ENTITY TO WHOM IT,1.0,0.7754,0.9551,0.2,True,True,True
+82092117,What is the FAX NO?,(614) 466- 5087,1.0,0.8301,0.966,0.2,True,True,True
+82092117,What is the FAX NUMBER?,(336) 335- 7392,1.0,0.8066,0.9613,0.2,True,True,True
+82092117,What is the PHONE NUMBER?,(336) 335- 7363,1.0,0.7559,0.9512,0.2,True,True,True
+82092117,What is the SENDER PHONE NUMBER?,June Flynn for Eric Brown/ (614) 466- 8980,1.0,0.9082,0.9816,0.2,True,True,True
+82200067_0069,What is the TO?,K. A. Sparrow,1.0,0.9004,0.9801,0.2,True,True,True
+82200067_0069,What is the FROM?,T. D. Blachly,1.0,0.8867,0.9773,0.2,True,True,True
+82200067_0069,What is the SEP 15?,x,1.0,0.75,0.95,0.2,True,True,True
+82200067_0069,What is the DIVISION?,DIVISION:,1.0,0.7734,0.9547,0.2,False,True,True
+82200067_0069,What is the DIVISION?,DIVISION:,1.0,0.7734,0.9547,0.2,False,True,True
+82200067_0069,What is the DIVISION?,DIVISION:,1.0,0.7734,0.9547,0.2,False,True,True
+82200067_0069,What is the DIVISION?,DIVISION:,1.0,0.7734,0.9547,0.2,False,True,True
+82200067_0069,What is the DIVISION?,DIVISION:,1.0,0.7734,0.9547,0.2,False,True,True
+82200067_0069,What is the DIVISION?,DIVISION:,1.0,0.7734,0.9547,0.2,False,True,True
+82200067_0069,What is the DIVISION?,Portland # REPS: 6,1.0,0.7734,0.9547,0.2,False,True,True
+82200067_0069,What is the DIVISION?,Boise # REPS: 2. 5,1.0,0.7734,0.9547,0.2,False,False,True
+82200067_0069,What is the DIVISION?,Eugene # REPS: 5,1.0,0.7734,0.9547,0.2,False,False,True
+82200067_0069,What is the REGION?,(ONLY IF PARTIAL REGION CONTINUE WITH DIVISION (S) SCOPE),1.0,0.8262,0.9652,0.2,True,True,True
+82200067_0069,What is the DIVISION?,Seattle South # REPS: 7,1.0,0.7734,0.9547,0.2,True,True,True
+82200067_0069,What is the DIVISION?,Seattle North # REPS: 4,1.0,0.7734,0.9547,0.2,True,True,True
+82200067_0069,What is the DIVISION?,Helena # REPS: 4,1.0,0.7734,0.9547,0.2,False,False,True
+82200067_0069,What is the NO OF STORES?,225,1.0,0.8438,0.9688,0.2,False,False,False
+82200067_0069,What is the NO OF STORES?,27,1.0,0.8438,0.9688,0.2,False,False,False
+82200067_0069,What is the NO OF STORES?,15,1.0,0.8438,0.9688,0.2,False,False,False
+82200067_0069,What is the NO OF STORES?,31,1.0,0.8438,0.9688,0.2,False,False,False
+82200067_0069,What is the NO OF STORES?,18,1.0,0.8438,0.9688,0.2,False,False,False
+82200067_0069,What is the NO OF STORES?,19,1.0,0.8438,0.9688,0.2,False,False,False
+82200067_0069,What is the NO OF STORES?,20,1.0,0.8438,0.9688,0.2,True,True,True
+82200067_0069,What is the NAME OF ACCOUNT?,Texaco Seattle,1.0,0.8613,0.9723,0.2,False,False,False
+82200067_0069,What is the NAME OF ACCOUNT?,Texaco Portland,1.0,0.8613,0.9723,0.2,False,False,False
+82200067_0069,What is the NAME OF ACCOUNT?,Maid -O Clover,1.0,0.8613,0.9723,0.2,False,False,False
+82200067_0069,What is the NAME OF ACCOUNT?,Dari Mart,1.0,0.8613,0.9723,0.2,False,False,False
+82200067_0069,What is the NAME OF ACCOUNT?,Zip Trip,1.0,0.8613,0.9723,0.2,False,False,False
+82200067_0069,What is the NAME OF ACCOUNT?,Maverick,1.0,0.8613,0.9723,0.2,False,False,False
+82200067_0069,What is the NAME OF ACCOUNT?,Astro Gas,1.0,0.8613,0.9723,0.2,True,True,True
+82200067_0069,What is the VOLUME?,105 / 5,1.0,0.5986,0.9197,0.2,False,False,False
+82200067_0069,What is the VOLUME?,61 / 3,1.0,0.5986,0.9197,0.2,False,False,False
+82200067_0069,What is the VOLUME?,20 / 2,1.0,0.5986,0.9197,0.2,False,True,True
+82200067_0069,What is the VOLUME?,125 / 5,1.0,0.5986,0.9197,0.2,False,False,False
+82200067_0069,What is the VOLUME?,77 / 1,1.0,0.5986,0.9197,0.2,False,False,False
+82200067_0069,What is the VOLUME?,106 / 4,1.0,0.5986,0.9197,0.2,False,False,False
+82200067_0069,What is the VOLUME?,600 / 7,1.0,0.5986,0.9197,0.2,True,True,True
+82250337_0338,What is the TO?,Sam Zolot,1.0,0.6348,0.927,0.2,True,True,True
+82250337_0338,What is the FROM?,D. J. Landro,1.0,0.8047,0.9609,0.2,True,True,True
+82250337_0338,What is the DATE?,2- Dec- 97,1.0,0.7695,0.9539,0.2,True,True,True
+82250337_0338,What is the MANUFACTURER?,B&W,1.0,0.8809,0.9762,0.2,True,True,True
+82250337_0338,What is the BRAND?,Kool Waterfall,1.0,0.5903,0.9181,0.2,True,True,True
+82250337_0338,What is the REPORTING PERIODS?,Oct.,1.0,0.8594,0.9719,0.2,False,False,False
+82250337_0338,What is the REPORTING PERIODS?,Dec.,1.0,0.8594,0.9719,0.2,False,True,True
+82250337_0338,What is the REPORTING PERIODS?,Jan.,1.0,0.8594,0.9719,0.2,False,False,False
+82250337_0338,What is the REPORTING PERIODS?,Nov.,1.0,0.8594,0.9719,0.2,True,True,True
+82250337_0338,What is the Nov?,X,1.0,0.7383,0.9477,0.2,True,True,True
+82250337_0338,What is the TYPE OF PACKINGS?,All Packings,1.0,0.8965,0.9793,0.2,True,True,True
+82250337_0338,What is the TEST MARKET GEOGRAPHY?,Divisions 621 and 627 wisconsin,1.0,0.9141,0.9828,0.2,True,True,True
+82250337_0338,What is the PRICE POINT?,FULLS $ P/ V $,1.0,0.8926,0.9785,0.2,True,True,True
+82250337_0338,What is the SALES FORCE INVOLVEMENT?,"They have crew- worked distribution, and it is reported that they may crew- work",1.0,0.8418,0.9684,0.2,True,True,True
+82250337_0338,What is the DISTRIBUTORS ACCEPTANCE INTRO TERMS INTRO DEALS INVOLVEMENT?,All accounts have the new packaging. It was not a problem obtaining new distribu,1.0,0.8164,0.9633,0.2,True,True,True
+82250337_0338,What is the CHAINS ACCEPTANCE MERCHANDISING?,"This has not been a problem. New packaging is just following on the old ""packagi",1.0,0.8457,0.9691,0.2,True,True,True
+82250337_0338,What is the INDEPENDENTS ACCEPTANCE MERCHANDISING?,Very well received. The packs are peing consolidated and promoted in select reta,1.0,0.7422,0.9484,0.2,True,True,True
+82250337_0338,What is the ADVERTISING EFFECTIVENESS OF P O S?,"The theme ""B"" Kool has replaced all previous POS. They have effectively replaced",1.0,0.8496,0.9699,0.2,True,True,True
+82251504,What is the Region?,17,1.0,0.6318,0.9264,0.2,True,True,True
+82251504,What is the cc?,D. O. S.,1.0,0.7539,0.9508,0.2,True,True,True
+82251504,What is the From?,Kent B. Mills,1.0,0.7656,0.9531,0.2,True,True,True
+82251504,What is the Area?,5,1.0,0.71,0.942,0.2,True,True,True
+82251504,What is the Chains?,"Payment"". was not place. The chains where were using the ""Flex Payment"" system w",1.0,0.5166,0.9033,0.2,False,False,False
+82251504,What is the Chains?,"This program has been successful to date with chains where our ""Flex",1.0,0.5166,0.9033,0.2,True,True,True
+82251504,What is the Independents?,"Additional P. V. merchandising is being secured quickly,",1.0,0.8574,0.9715,0.2,True,True,True
+82251504,What is the Distribution by to?,DM to RSM 1st of Month RSM to R W. C. 10th,1.0,0.7197,0.9439,0.2,True,True,True
+82251504,What is the Comment on the assembly of displays and?,The displays are easily assembled and durable. Some questions have been raised c,1.0,0.8574,0.9715,0.2,True,True,True
+82251504,What is the application of shields?,The displays are easily assembled and durable. Some questions have been raised c,1.0,0.7305,0.9461,0.2,True,True,True
+82251504,What is the Pemanent Advertising Evaluation Effectiveness Acceptance P 1 P 5  C 5 Plans Only?,Not available at this time,1.0,0.8027,0.9605,0.2,True,True,True
+82252956_2958,What is the SUBMISSION DATE?,AUG 4,1.0,0.8066,0.9613,0.2,False,False,False
+82252956_2958,What is the SUBMISSION DATE?,SEP 15,1.0,0.8066,0.9613,0.2,False,False,False
+82252956_2958,What is the SUBMISSION DATE?,JUN 23,1.0,0.8066,0.9613,0.2,False,False,False
+82252956_2958,What is the SUBMISSION DATE?,MAY 12,1.0,0.8066,0.9613,0.2,True,True,True
+82252956_2958,What is the DIVISION?,DIVISION NAME:,1.0,0.7754,0.9551,0.2,False,False,False
+82252956_2958,What is the DIVISION?,DIVISION NAME:,1.0,0.7754,0.9551,0.2,False,False,False
+82252956_2958,What is the DIVISION?,DIVISION NAME:,1.0,0.7754,0.9551,0.2,False,False,False
+82252956_2958,What is the DIVISION?,DIVISION NAME:,1.0,0.7754,0.9551,0.2,False,False,False
+82252956_2958,What is the DIVISION?,DIVISION NAME:,1.0,0.7754,0.9551,0.2,False,False,False
+82252956_2958,What is the DIVISION?,DIVISION NAME:,1.0,0.7754,0.9551,0.2,False,False,False
+82252956_2958,What is the DIVISION?,# REP,1.0,0.7754,0.9551,0.2,False,False,False
+82252956_2958,What is the DIVISION?,# REP,1.0,0.7754,0.9551,0.2,False,False,False
+82252956_2958,What is the DIVISION?,# REPS,1.0,0.7754,0.9551,0.2,True,True,True
+82252956_2958,What is the REP?,7,1.0,0.8379,0.9676,0.2,True,True,True
+82252956_2958,What is the REP?,7,1.0,0.8379,0.9676,0.2,True,True,True
+82252956_2958,What is the TO?,K. A. Sparrow,1.0,0.8867,0.9773,0.2,True,True,True
+82252956_2958,What is the FROM?,D. J. Landro,1.0,0.9355,0.9871,0.2,True,True,True
+82252956_2958,What is the SUBJECT?,OLD GOLD MENTHOL LIGHTS & ULTRA LIGHTS 100'S PROGRESS REPORT,1.0,0.8965,0.9793,0.2,True,True,True
+82252956_2958,What is the INDLOR VOLUME?,144/14,1.0,0.7852,0.957,0.2,True,True,True
+82252956_2958,What is the NO OF STORES?,93,1.0,0.8848,0.977,0.2,True,True,True
+82252956_2958,What is the DIVISION NAME?,Milw. South,1.0,0.8125,0.9625,0.2,True,True,True
+82252956_2958,What is the DIVISION NAME?,Milw. North,1.0,0.8125,0.9625,0.2,True,True,True
+82252956_2958,What is the NAME OF ACCOUNT?,Walgreen Drug,1.0,0.8887,0.9777,0.2,True,True,True
+82253058_3059,What is the TO?,MRS. K. A. SPARROW,1.0,0.6572,0.9314,0.2,True,True,True
+82253058_3059,What is the FROM?,R. G. Ryan,1.0,0.9102,0.982,0.2,True,True,True
+82253058_3059,What is the DATE?,12/ 10/ 96,1.0,0.9316,0.9863,0.2,True,True,True
+82253058_3059,What is the REPORTING PERIODS?,AUG,1.0,0.8711,0.9742,0.2,False,False,False
+82253058_3059,What is the REPORTING PERIODS?,SEPT,1.0,0.8711,0.9742,0.2,False,False,False
+82253058_3059,What is the REPORTING PERIODS?,OCT,1.0,0.8711,0.9742,0.2,False,False,False
+82253058_3059,What is the REPORTING PERIODS?,NOV,1.0,0.8711,0.9742,0.2,True,True,True
+82253058_3059,What is the NOV?,X,1.0,0.6963,0.9393,0.2,True,True,True
+82253058_3059,What is the MANUFACTURER?,R. J. Reynolds,1.0,0.8242,0.9648,0.2,True,True,True
+82253058_3059,What is the BRAND?,Camel Menthol,1.0,0.6992,0.9398,0.2,True,True,True
+82253058_3059,What is the TYPE OF PACKINGS?,Full Flavor Box and Light Box,1.0,0.7139,0.9428,0.2,True,True,True
+82253058_3059,What is the TEST MARKET GEOGRAPHY?,All of Region 7.,1.0,0.9102,0.982,0.2,True,True,True
+82253058_3059,What is the PRICE POINT?,FULL $ 11.89 P/ V $ (Indicate Distributor's Cost Per Carton),1.0,0.8379,0.9676,0.2,True,True,True
+82253058_3059,What is the SALES FORCE INVOLVEMENT?,Merchandising the top tray of permanent counter displays and labeling,1.0,0.8516,0.9703,0.2,False,False,False
+82253058_3059,What is the SALES FORCE INVOLVEMENT?,carton fixtures in the Camel section. Also placing metal signs and temporary cou,1.0,0.8516,0.9703,0.2,True,True,True
+82253058_3059,What is the DISTRIBUTORS  ACCEPTANCE INTRO TERMS INTRO DEALS?,Product is being introduced to all Direct: Accounts in the Region. Acceptance is,1.0,0.8379,0.9676,0.2,True,True,True
+82253058_3059,What is the DISTRIBUTOR INVOLVEMENT?,Assembly of promotional products and shipment to retail Indianapolis Direct Acco,1.0,0.7695,0.9539,0.2,True,True,True
+82253058_3059,What is the CHAINS  ACCEPTANCE MERCHANDISING ALLOWANCE?,Chain acceptance has been very good.,1.0,0.873,0.9746,0.2,True,True,True
+82253058_3059,What is the INDEPENDENTS  ACCEPTANCE MERCHANDISING ALLOWANCE?,Acceptance is better at high volume locations than at lower volume retail calls.,1.0,0.7871,0.9574,0.2,True,True,True
+82253245_3247,What is the TO?,K. A. Sparrow,1.0,0.918,0.9836,0.2,True,True,True
+82253245_3247,What is the FROM?,R. E. Lane,1.0,0.9395,0.9879,0.2,True,True,True
+82253245_3247,What is the JUNE 30?,X,1.0,0.7871,0.9574,0.2,True,True,True
+82253245_3247,What is the SELL?,Overall pre- sell efforts were successful Retail accounts that previously stocke,1.0,0.7051,0.941,0.2,False,False,False
+82253245_3247,What is the SELL?,Style Full Price accepted the introduction of the low price,1.0,0.7051,0.941,0.2,True,True,True
+82253245_3247,What is the NAME OF ACCOUNT?,Sheetz,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NO OF STORES?,18,1.0,0.7812,0.9563,0.2,False,False,False
+82253245_3247,What is the NO OF STORES?,150,1.0,0.7812,0.9563,0.2,False,False,False
+82253245_3247,What is the NO OF STORES?,183,1.0,0.7812,0.9563,0.2,False,True,True
+82253245_3247,What is the NO OF STORES?,21,1.0,0.7812,0.9563,0.2,False,False,False
+82253245_3247,What is the NO OF STORES?,82,1.0,0.7812,0.9563,0.2,False,False,False
+82253245_3247,What is the NO OF STORES?,106,1.0,0.7812,0.9563,0.2,False,False,False
+82253245_3247,What is the NO OF STORES?,87,1.0,0.7812,0.9563,0.2,False,False,False
+82253245_3247,What is the NO OF STORES?,5,1.0,0.7812,0.9563,0.2,False,False,False
+82253245_3247,What is the NO OF STORES?,23,1.0,0.7812,0.9563,0.2,False,False,False
+82253245_3247,What is the NO OF STORES?,35,1.0,0.7812,0.9563,0.2,False,False,False
+82253245_3247,What is the NO OF STORES?,43,1.0,0.7812,0.9563,0.2,True,True,True
+82253245_3247,What is the NAME OF ACCOUNT?,Kroger,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NAME OF ACCOUNT?,cvs,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the SUBMISSION DATE?,JUNE 30,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the SUBMISSION DATE?,SEP 22,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the SUBMISSION DATE?,NOV 10,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the SUBMISSION DATE?,AUG 11,1.0,0.873,0.9746,0.2,True,True,True
+82253245_3247,What is the BIGIF 2 FOR 1?,Proved to be an excellent tool for pulling the balance of Style Full Price packs,1.0,0.8535,0.9707,0.2,False,False,False
+82253245_3247,What is the BIGIF 2 FOR 1?,the system. This aided the field greatly during the transition,1.0,0.8535,0.9707,0.2,True,True,True
+82253245_3247,What is the 700 CARTON COUPON BUYDOWN?,Effective in those retail calls that we could not exchange product out of.,1.0,0.8809,0.9762,0.2,False,False,False
+82253245_3247,What is the 700 CARTON COUPON BUYDOWN?,Those situations were limited.,1.0,0.8809,0.9762,0.2,True,True,True
+82253245_3247,What is the NAME OF ACCOUNT?,M. Maskos & Sons,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NAME OF ACCOUNT?,Pollock Candy and Cigar,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NAME OF ACCOUNT?,McKeesport Candy Co.,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NAME OF ACCOUNT?,Sicc Serva,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NAME OF ACCOUNT?,Thrift/ Eckerd,1.0,0.873,0.9746,0.2,True,True,True
+82253245_3247,What is the IND LOR VOLUME?,104/ 22,1.0,0.6934,0.9387,0.2,False,False,False
+82253245_3247,What is the IND LOR VOLUME?,521/ 42,1.0,0.6934,0.9387,0.2,False,False,False
+82253245_3247,What is the IND LOR VOLUME?,137/ 20,1.0,0.6934,0.9387,0.2,True,True,True
+82253245_3247,What is the NAME OF ACCOUNT?,Rich Oil,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NAME OF ACCOUNT?,Super America,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NAME OF ACCOUNT?,W H Smith,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NAME OF ACCOUNT?,7- 11 318 Zon,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NAME OF ACCOUNT?,Dairy Marts,1.0,0.873,0.9746,0.2,False,False,False
+82253245_3247,What is the NAME OF ACCOUNT?,Widman Drugs,1.0,0.873,0.9746,0.2,False,True,True
+82253362_3364,What is the TO?,K. A. Sparrow,1.0,0.8828,0.9766,0.2,True,True,True
+82253362_3364,What is the FROM?,J. L. McGinnis,1.0,0.959,0.9918,0.2,True,True,True
+82253362_3364,What is the SUBJECT?,MAVERICK SPECIALS MENTHOL - PROGRESS REPORT,1.0,0.8906,0.9781,0.2,True,True,True
+82253362_3364,What is the SEP 22?,☑,1.0,0.6592,0.9318,0.2,False,False,False
+82253362_3364,What is the REGION?,FULL,1.0,0.7598,0.952,0.2,False,False,False
+82253362_3364,What is the REGION?,PARTIAL,1.0,0.7598,0.952,0.2,True,True,True
+82253362_3364,What is the FULL?,X,1.0,0.6924,0.9385,0.2,True,True,True
+82253362_3364,What is the DIVISION?,DIVISION NAME:,1.0,0.7715,0.9543,0.2,False,False,False
+82253362_3364,What is the DIVISION?,DIVISION NAME:,1.0,0.7715,0.9543,0.2,False,False,False
+82253362_3364,What is the DIVISION?,DIVISION NAME:,1.0,0.7715,0.9543,0.2,False,False,False
+82253362_3364,What is the DIVISION?,DIVISION NAME:,1.0,0.7715,0.9543,0.2,False,False,False
+82253362_3364,What is the DIVISION?,DIVISION NAME:,1.0,0.7715,0.9543,0.2,False,False,False
+82253362_3364,What is the DIVISION?,DIVISION NAME:,1.0,0.7715,0.9543,0.2,False,False,False
+82253362_3364,What is the DIVISION?,# REPS,1.0,0.7715,0.9543,0.2,True,True,True
+82253362_3364,What is the DIVISION?,# REPS,1.0,0.7715,0.9543,0.2,True,True,True
+82253362_3364,What is the DIVISION?,# REPS,1.0,0.7715,0.9543,0.2,True,True,True
+82253362_3364,What is the NO OF STORES?,20,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,15,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,29,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,44,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,17,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,34,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,15,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,20,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,22,1.0,0.832,0.9664,0.2,False,True,True
+82253362_3364,What is the NO OF STORES?,27,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,15,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,37,1.0,0.832,0.9664,0.2,True,True,True
+82253362_3364,What is the NAME OF ACCOUNT?,Chevron,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Exxon,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Walgreen's,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,?,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,?,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,?,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,?,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,?,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,?,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,?,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,115,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,38,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,217,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,38,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,27,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,70,1.0,0.832,0.9664,0.2,False,False,False
+82253362_3364,What is the NO OF STORES?,177,1.0,0.832,0.9664,0.2,False,True,True
+82253362_3364,What is the SUBMISSION DATE?,MAY 19 ☐,1.0,0.7832,0.9566,0.2,False,False,False
+82253362_3364,What is the SUBMISSION DATE?,JUN 30 ☐,1.0,0.7832,0.9566,0.2,False,False,False
+82253362_3364,What is the SUBMISSION DATE?,AUG 11 ☐,1.0,0.7832,0.9566,0.2,False,False,False
+82253362_3364,What is the SUBMISSION DATE?,SEP 22,1.0,0.7832,0.9566,0.2,True,True,True
+82253362_3364,What is the NAME OF ACCOUNT?,Don & Bens,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Western Beverage,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Speedy Stop,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Get Go,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Valley Shamrock,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Albertson's -Houston,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Mini Mart,1.0,0.8789,0.9758,0.2,False,True,True
+82253362_3364,What is the NAME OF ACCOUNT?,Neal One Stop,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Shopper Mart,1.0,0.8789,0.9758,0.2,False,True,True
+82253362_3364,What is the IND LOR VOLUME?,26/ 2,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,42/ 2,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,106 /4,1.0,0.8262,0.9652,0.2,False,True,True
+82253362_3364,What is the IND LOR VOLUME?,62/ 2,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,78/ 4,1.0,0.8262,0.9652,0.2,False,True,True
+82253362_3364,What is the IND LOR VOLUME?,319/ 16,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,65/ 3,1.0,0.8262,0.9652,0.2,True,True,True
+82253362_3364,What is the IND LOR VOLUME?,69/ 3,1.0,0.8262,0.9652,0.2,True,True,True
+82253362_3364,What is the IND LOR VOLUME?,80/ 4,1.0,0.8262,0.9652,0.2,False,True,True
+82253362_3364,What is the NAME OF ACCOUNT?,Sac N Pac,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,ACO Texaco,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Lone Star,1.0,0.8789,0.9758,0.2,True,True,True
+82253362_3364,What is the IND LOR VOLUME?,75/ 2,1.0,0.8262,0.9652,0.2,False,False,False
+82253362_3364,What is the IND LOR VOLUME?,95/ 3,1.0,0.8262,0.9652,0.2,True,True,True
+82253362_3364,What is the IND LOR VOLUME?,76/ 3,1.0,0.8262,0.9652,0.2,True,True,True
+82253362_3364,What is the NAME OF ACCOUNT?,Brookshire Bro's,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Eckerd Drugs S. Texas,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Philip's 66,1.0,0.8789,0.9758,0.2,False,False,False
+82253362_3364,What is the NAME OF ACCOUNT?,Star Enterprise,1.0,0.8789,0.9758,0.2,True,True,True
+82254765,What is the TO?,K. A. SPARROW,1.0,0.8945,0.9789,0.2,True,True,True
+82254765,What is the FROM?,S. Reindel,1.0,0.9219,0.9844,0.2,True,True,True
+82254765,What is the DATE TO NYO?,1/24/97,1.0,0.8555,0.9711,0.2,True,True,True
+82254765,What is the NEWPORT K S?,2,1.0,0.8418,0.9684,0.2,True,True,True
+82254765,What is the NEWPORT LTS K S?,1,1.0,0.8379,0.9676,0.2,True,True,True
+82254765,What is the TRUE K S?,1,1.0,0.8066,0.9613,0.2,True,True,True
+82254765,What is the KENT K S?,1,1.0,0.7441,0.9488,0.2,True,True,True
+82254765,What is the ITEMS?,BASEBALL CAP,1.0,0.7754,0.9551,0.2,False,False,False
+82254765,What is the ITEMS?,WATER BOTTLES,1.0,0.7754,0.9551,0.2,True,True,True
+82254765,What is the DATE FORWARDED TO PROMOTION SERVICES?,zbulan,1.0,0.8848,0.977,0.2,True,True,True
+82254765,What is the QUANTITY REQUIRED?,1500,1.0,0.9043,0.9809,0.2,False,False,False
+82254765,What is the QUANTITY REQUIRED?,500,1.0,0.9043,0.9809,0.2,True,True,True
+82254765,What is the DIV NAME NO?,Nassau/ 107,1.0,0.8652,0.973,0.2,True,True,True
+82254765,What is the NAME OF EVENT?,H. Levinson Tradeshow,1.0,0.8516,0.9703,0.2,True,True,True
+82254765,What is the DATE OF EVENT?,3/18/97,1.0,0.8887,0.9777,0.2,True,True,True
+82254765,What is the SAMPLES ITEMS REQUIRED?,SAMPLE 10'S (400 PACKS PER CASE),1.0,0.9043,0.9809,0.2,True,True,True
+82254765,What is the SHIP TO?,CUSTOMER SHIPPING NUMBER,1.0,0.8125,0.9625,0.2,True,True,True
+82254765,What is the CUSTOMER SHIPPING NUMBER?,198- 1160006,1.0,0.8789,0.9758,0.2,True,True,True
+82254765,What is the NYO ONLY?,DATE FORWARDED TO PROMOTION SERVICES:,1.0,0.7383,0.9477,0.2,True,True,True
+82491256,What is the COURT?,San Francisco Superior Court - No. 996378,1.0,0.9121,0.9824,0.2,True,True,True
+82491256,What is the CASE TYPE?,Asbestos,1.0,0.8535,0.9707,0.2,True,True,True
+82491256,What is the CASE NAME?,"Wanda G. Robinson and Carroll Robinson v Raybestos- Manhattan, et al.",1.0,0.8789,0.9758,0.2,True,True,True
+82491256,What is the LORILLARD ENTITIES?,Lorillard Tobacco Company,1.0,0.6621,0.9324,0.2,True,True,True
+82491256,What is the DATE FILED?,"July 23, 1998",1.0,0.9082,0.9816,0.2,True,True,True
+82491256,What is the DATE SERVED?,"August 3, 1998",1.0,0.8457,0.9691,0.2,True,True,True
+82491256,What is the PLAINTIFF COUNSEL?,"Wartnick, Chaber, Harowitz, Smith & Tigerman Madelyn J. Chaber 101 California St",1.0,0.8027,0.9605,0.2,True,True,True
+82504862,What is the COURT?,San Francisco Superior Court- No. 996382,1.0,0.9102,0.982,0.2,True,True,True
+82504862,What is the CASE TYPE?,Asbestos,1.0,0.8555,0.9711,0.2,True,True,True
+82504862,What is the CASE NAME?,Donald D. Sellers and Robin J. Sellers v. Raybestos Manhattan et al.,1.0,0.8906,0.9781,0.2,True,True,True
+82504862,What is the LORILLARD ENTITIES?,Lorillard Tobacco Company,1.0,0.7051,0.941,0.2,True,True,True
+82504862,What is the DATE SERVED?,"August 3, 1998",1.0,0.8516,0.9703,0.2,True,True,True
+82504862,What is the PLAINTIEES COUNSEL?,"Wartnick Chaber, Harowitz, Smith& Tigerman StephenM. Tigerman 101 California Str",1.0,0.7441,0.9488,0.2,True,True,True
+82562350,What is the To?,Mr. Randy Spell,1.0,0.8535,0.9707,0.2,True,True,True
+82562350,What is the CC?,Mr. Fred Paternostro,1.0,0.7012,0.9402,0.2,True,True,True
+82562350,What is the Re?,Legal- lowa,1.0,0.7354,0.9471,0.2,True,True,True
+82562350,What is the From?,Rick Redfield,1.0,0.8984,0.9797,0.2,True,True,True
+82562350,What is the Date?,"May 1, 2000",1.0,0.8398,0.968,0.2,True,True,True
+82562350,What is the Fax?,952 894- 9690,1.0,0.793,0.9586,0.2,True,True,True
+82562350,What is the Pages?,4,1.0,0.8848,0.977,0.2,True,True,True
+82562350,What is the Comments?,Attached is the Iowa Department of Revenue and Finance Minimum Legal Prices on C,1.0,0.7578,0.9516,0.2,True,True,True
+82562350,What is the Telephone?,(952) 694-2238,1.0,0.6289,0.9258,0.2,True,True,True
+82573104,What is the Date?,"December 9, 1999",1.0,0.9668,0.9934,0.2,True,True,True
+82573104,What is the To?,"Haney H. Bell, Esq.",1.0,0.9375,0.9875,0.2,True,True,True
+82573104,What is the From?,David H. Remes (202) 778 5212 - direct fax,1.0,0.9473,0.9895,0.2,True,True,True
+82573104,What is the Room?,803E // Pages (including cover),1.0,0.8086,0.9617,0.2,True,True,True
+82837252,What is the DATE?,8/ 10/ 90,1.0,0.8594,0.9719,0.2,True,True,True
+82837252,What is the MANUFACTURER?,B & W,1.0,0.8828,0.9766,0.2,True,True,True
+82837252,What is the cc?,A. H. Tisch R. H. Orcutt M. A. Peterson T. H. Mau L. Gordon J. P. Mastandrea,1.0,0.7012,0.9402,0.2,False,False,False
+82837252,What is the cc?,G. Telford F. J. Schultz A. W. Spears N. P. Ruffalo T. Achey P. J. McCann A. J. ,1.0,0.7012,0.9402,0.2,False,False,False
+82837252,What is the cc?,J. J. Tatulli L. H. Kersh J. R. Slater S. T. Jones R S. Goldbrenner E. R. Harrow,1.0,0.7012,0.9402,0.2,True,True,True
+82837252,What is the REPORTED BY?,"BOBBY MILLS, REGIONAL SALES MGR., INDIANAPOLIS, IN",1.0,0.8984,0.9797,0.2,True,True,True
+82837252,What is the SOURCE OF INFORMATION?,"HALL RODECAP, NOBLESVILLE, IN",1.0,0.877,0.9754,0.2,True,True,True
+82837252,What is the BRAND NAME?,VICEROY KING BOX AND VICEROY LIGHTS KING BOX,1.0,0.8496,0.9699,0.2,True,True,True
+82837252,What is the OTHER INFORMATION?,SEE ATTACHED INFORMATION SHEET,1.0,0.8457,0.9691,0.2,True,True,True
+83443897,What is the DATE?,"January 11, 1999",1.0,0.9688,0.9938,0.2,True,True,True
+83443897,What is the COMPANY?,Lorillard Tobacco Company,1.0,0.8613,0.9723,0.2,True,True,True
+83443897,What is the PHONE?,336/ 373- 6750,1.0,0.7832,0.9566,0.2,False,True,True
+83443897,What is the FROM?,Andy Zausner and Rob Mangas,1.0,0.8594,0.9719,0.2,True,True,True
+83443897,What is the PHONE?,202/ 828- 2259 and 202/ 828 2241,1.0,0.7832,0.9566,0.2,True,True,True
+83443897,What is the MESSAGE?,The following is for your review,1.0,0.834,0.9668,0.2,False,False,False
+83443897,What is the MESSAGE?,JAN 1 2 1999,1.0,0.834,0.9668,0.2,True,True,True
+83443897,What is the HARD COPY TO FOLLOW?,YES,1.0,0.8164,0.9633,0.2,False,False,False
+83443897,What is the HARD COPY TO FOLLOW?,NO,1.0,0.8164,0.9633,0.2,True,True,True
+83443897,What is the NO?,X,1.0,0.7539,0.9508,0.2,True,True,True
+83443897,What is the PAGES including Cover Sheet?,2,1.0,0.7754,0.9551,0.2,True,True,True
+83443897,What is the CLIENT NO?,L8557 002,1.0,0.8789,0.9758,0.2,True,True,True
+83443897,What is the MESSAGE TO?,Dewey Tedder,1.0,0.7754,0.9551,0.2,True,True,True
+83443897,What is the FAX NUMBER?,336/ 373- 6917,1.0,0.8594,0.9719,0.2,True,True,True
+83553333_3334,What is the Sender?,Charles Duggan,1.0,0.7754,0.9551,0.2,True,True,True
+83553333_3334,What is the Date?,November,1.0,0.8965,0.9793,0.2,False,False,False
+83553333_3334,What is the Date?,1999,1.0,0.8965,0.9793,0.2,True,True,True
+83553333_3334,What is the To?,Thomas M. Sobol,1.0,0.8438,0.9688,0.2,False,False,False
+83553333_3334,What is the To?,Joseph F. Rice,1.0,0.8438,0.9688,0.2,False,False,False
+83553333_3334,What is the To?,Robert V. Costello Jeffrey D. Woolf,1.0,0.8438,0.9688,0.2,False,False,False
+83553333_3334,What is the To?,Richard M. Heimann,1.0,0.8438,0.9688,0.2,False,False,False
+83553333_3334,What is the To?,Michael P. Thornton,1.0,0.8438,0.9688,0.2,True,True,True
+83553333_3334,What is the Reference?,17555 002,1.0,0.8047,0.9609,0.2,True,True,True
+83553333_3334,What is the Number of Pages this page included?,6,1.0,0.9004,0.9801,0.2,True,True,True
+83553333_3334,What is the Fax Transmittal?,"450 Lexington Avenue New York, NY 10017 212- 450- 4000",1.0,0.7539,0.9508,0.2,True,True,True
+83553333_3334,What is the Sender Voice Number?,212- 450- 4785,1.0,0.9121,0.9824,0.2,True,True,True
+83553333_3334,What is the If problems receiving this fax call?,212- 450- 4785,1.0,0.8203,0.9641,0.2,True,True,True
+83553333_3334,What is the Sender Fax Number?,212- 450- 3785,1.0,0.832,0.9664,0.2,True,True,True
+83553333_3334,What is the Fax Number?,617- 439- 3278,1.0,0.709,0.9418,0.2,False,False,False
+83553333_3334,What is the Fax Number?,843- 720- 9290,1.0,0.709,0.9418,0.2,False,False,False
+83553333_3334,What is the Fax Number?,617- 722- 0286,1.0,0.709,0.9418,0.2,False,False,False
+83553333_3334,What is the Fax Number?,415- 956- 1008,1.0,0.709,0.9418,0.2,False,False,False
+83553333_3334,What is the Fax Number?,617- 720- 2445,1.0,0.709,0.9418,0.2,True,True,True
+83553333_3334,What is the Company?,Brown Rudnick Freed & Gesmer,1.0,0.8008,0.9602,0.2,False,False,False
+83553333_3334,What is the Company?,"Ness, Motley, Loadholt, Richardson & Poole",1.0,0.8008,0.9602,0.2,False,False,False
+83553333_3334,What is the Company?,"Schneider, Reilly, Zabin & Costello",1.0,0.8008,0.9602,0.2,False,False,False
+83553333_3334,What is the Company?,"Lieff, Cabraser & Heimann",1.0,0.8008,0.9602,0.2,False,False,False
+83553333_3334,What is the Company?,"Thomton, Early & Naumes",1.0,0.8008,0.9602,0.2,True,True,True
+83553333_3334,What is the Recipient Phone Number?,617- 330- 9000,1.0,0.8887,0.9777,0.2,False,False,False
+83553333_3334,What is the Recipient Phone Number?,843- 720 9000,1.0,0.8887,0.9777,0.2,False,False,False
+83553333_3334,What is the Recipient Phone Number?,617- 227- 7500,1.0,0.8887,0.9777,0.2,False,False,False
+83553333_3334,What is the Recipient Phone Number?,415- 956- 1000,1.0,0.8887,0.9777,0.2,False,False,False
+83553333_3334,What is the Recipient Phone Number?,617- 720- 1333,1.0,0.8887,0.9777,0.2,True,True,True
+83553333_3334,What is the Confidentiality Note?,This only for the person or entity may besi pavilegedal,1.0,0.6904,0.9381,0.2,False,False,False
+83553333_3334,What is the Confidentiality Note?,"of otherwis protected from disclosos. Disscnlation, distribution popying of the ",1.0,0.6904,0.9381,0.2,True,True,True
+83573282,What is the Date?,"January 14, 1999",1.0,0.9746,0.9949,0.2,True,True,True
+83573282,What is the From?,Steve W. Berman,1.0,0.9688,0.9938,0.2,True,True,True
+83573282,What is the Re?,Tobacco - Fee Payment Agreement and Release,1.0,0.7158,0.9432,0.2,True,True,True
+83573282,What is the Recipients?,Mr. Meyer G. Koplow,1.0,0.7754,0.9551,0.2,False,False,False
+83573282,What is the Recipients?,Mr. Arthur F. Golden,1.0,0.7754,0.9551,0.2,False,False,False
+83573282,What is the Recipients?,Mr. Martin Barrington,1.0,0.7754,0.9551,0.2,False,False,False
+83573282,What is the Recipients?,Mr. F. Anthony Burke,1.0,0.7754,0.9551,0.2,False,False,False
+83573282,What is the Recipients?,Mr. Ronald Milstein,1.0,0.7754,0.9551,0.2,False,False,False
+83573282,What is the Recipients?,Mr. Charles A. Blixt,1.0,0.7754,0.9551,0.2,False,False,False
+83573282,What is the Recipients?,Mr. Stephen R. Patton,1.0,0.7754,0.9551,0.2,True,True,True
+83573282,What is the Company?,"Wachtell, Lipton, Rosen & Katz",1.0,0.793,0.9586,0.2,False,False,False
+83573282,What is the Company?,"Davis, Polk & Wardwell",1.0,0.793,0.9586,0.2,False,False,False
+83573282,What is the Company?,Philip Morris Inc.,1.0,0.793,0.9586,0.2,False,False,False
+83573282,What is the Company?,Brown & Williamson Tobacco Corp.,1.0,0.793,0.9586,0.2,False,False,False
+83573282,What is the Company?,Lorillard Tobacco Co.,1.0,0.793,0.9586,0.2,False,False,False
+83573282,What is the Company?,R. J. Reynolds Tobacco Co,1.0,0.793,0.9586,0.2,False,False,False
+83573282,What is the Company?,Kirkland & Ellis,1.0,0.793,0.9586,0.2,True,True,True
+83573282,What is the No of Pages?,37 (including this page),1.0,0.9004,0.9801,0.2,True,True,True
+83573282,What is the File No?,1129. 01,1.0,0.8105,0.9621,0.2,True,True,True
+83573282,What is the Phone No?,(212) 403- 1000,1.0,0.6206,0.9241,0.2,False,False,False
+83573282,What is the Phone No?,(212) 450- 4000,1.0,0.6206,0.9241,0.2,False,False,False
+83573282,What is the Phone No?,(312) 861- 2000,1.0,0.6206,0.9241,0.2,True,True,True
+83573282,What is the Fax No?,(212) 403- 2000,1.0,0.7598,0.952,0.2,False,False,False
+83573282,What is the Fax No?,(212) 450- 4800,1.0,0.7598,0.952,0.2,False,False,False
+83573282,What is the Fax No?,(917) 663- 5399,1.0,0.7598,0.952,0.2,False,False,False
+83573282,What is the Fax No?,(502) 568- 7297,1.0,0.7598,0.952,0.2,False,False,False
+83573282,What is the Fax No?,(336) 335- 7707,1.0,0.7598,0.952,0.2,False,False,False
+83573282,What is the Fax No?,(336) 741- 2998,1.0,0.7598,0.952,0.2,False,False,False
+83573282,What is the Fax No?,(312) 861- 2200,1.0,0.7598,0.952,0.2,True,True,True
+83594639,What is the Date?,"September 22, 1997",1.0,0.9609,0.9922,0.2,True,True,True
+83594639,What is the To?,Ron Milstein,1.0,0.9297,0.9859,0.2,True,True,True
+83594639,What is the Company?,Lorillard,1.0,0.8145,0.9629,0.2,True,True,True
+83594639,What is the From?,"""JJ"" Klein",1.0,0.9473,0.9895,0.2,True,True,True
+83594639,What is the Pages Including cover page?,3,1.0,0.8789,0.9758,0.2,True,True,True
+83594639,What is the Fax Number?,(910) 335 7707,1.0,0.8281,0.9656,0.2,True,True,True
+83624198,What is the DATE?,"February 25, 1998",1.0,0.8301,0.966,0.2,True,True,True
+83624198,What is the COMPANY?,Lorillard Tobacco Company,1.0,0.8164,0.9633,0.2,True,True,True
+83624198,What is the PHONE?,910 /335 -7718,1.0,0.7676,0.9535,0.2,True,True,True
+83624198,What is the FROM?,Andy Zausner,1.0,0.9336,0.9867,0.2,True,True,True
+83624198,What is the PHONE?,202 /828 -2259,1.0,0.7676,0.9535,0.2,False,True,True
+83624198,What is the MESSAGE?,See attached fax from the Committee on Commerce just received in my office. Call,1.0,0.8027,0.9605,0.2,False,True,True
+83624198,What is the HARD COPY TO FOLLOW?,YES,1.0,0.9082,0.9816,0.2,False,False,False
+83624198,What is the HARD COPY TO FOLLOW?,NO,1.0,0.9082,0.9816,0.2,True,True,True
+83624198,What is the PAGES including Cover Sheet?,12,1.0,0.8203,0.9641,0.2,True,True,True
+83624198,What is the Tel?,202 785 9700,1.0,0.7383,0.9477,0.2,True,True,True
+83624198,What is the Fax?,202 -887 -0589,1.0,0.8535,0.9707,0.2,True,True,True
+83624198,What is the CLIENT NO?,L8557 002,1.0,0.8086,0.9617,0.2,True,True,True
+83624198,What is the MESSAGE TO?,Ronald S. Milstein,1.0,0.8145,0.9629,0.2,True,True,True
+83624198,What is the FAX NUMBER?,910/ 335- 7707,1.0,0.8242,0.9648,0.2,True,True,True
+83635935,What is the DATE?,"June 4, 1997",1.0,0.9746,0.9949,0.2,True,True,True
+83635935,What is the TO?,Dr. Spears/ A. J. Stevens/ R. Milstein,1.0,0.9238,0.9848,0.2,True,True,True
+83635935,What is the FROM?,Barry Hirsch,1.0,0.9141,0.9828,0.2,True,True,True
+83635935,What is the OUR FAX NUMBER?,(212) 935 6801,1.0,0.7969,0.9594,0.2,True,True,True
+83641919_1921,What is the Number of Stores?,31,1.0,0.834,0.9668,0.2,True,True,True
+83641919_1921,What is the Number of Stores?,1818,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,22,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,15,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,24,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,19,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,15,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,209,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,32,1.0,0.834,0.9668,0.2,False,True,True
+83641919_1921,What is the IndLor Volume?,151/15,1.0,0.8418,0.9684,0.2,False,False,False
+83641919_1921,What is the IndLor Volume?,81/9,1.0,0.8418,0.9684,0.2,False,False,False
+83641919_1921,What is the IndLor Volume?,138/9,1.0,0.8418,0.9684,0.2,False,False,False
+83641919_1921,What is the IndLor Volume?,140/13,1.0,0.8418,0.9684,0.2,False,False,False
+83641919_1921,What is the IndLor Volume?,117/9,1.0,0.8418,0.9684,0.2,False,False,False
+83641919_1921,What is the IndLor Volume?,118/8,1.0,0.8418,0.9684,0.2,False,False,False
+83641919_1921,What is the IndLor Volume?,166/15,1.0,0.8418,0.9684,0.2,False,False,False
+83641919_1921,What is the IndLor Volume?,115/13,1.0,0.8418,0.9684,0.2,False,False,False
+83641919_1921,What is the IndLor Volume?,163/11,1.0,0.8418,0.9684,0.2,False,True,True
+83641919_1921,What is the DIVISION?,DIVISION NAME:,1.0,0.7656,0.9531,0.2,True,True,True
+83641919_1921,What is the DIVISION?,DIVISION NAME:,1.0,0.7656,0.9531,0.2,True,True,True
+83641919_1921,What is the DIVISION?,DIVISION NAME:,1.0,0.7656,0.9531,0.2,True,True,True
+83641919_1921,What is the DIVISION?,DIVISION NAME:,1.0,0.7656,0.9531,0.2,True,True,True
+83641919_1921,What is the DIVISION?,DIVISION NAME:,1.0,0.7656,0.9531,0.2,True,True,True
+83641919_1921,What is the DIVISION?,DIVISION NAME:,1.0,0.7656,0.9531,0.2,True,True,True
+83641919_1921,What is the REGION?,FULL,1.0,0.8359,0.9672,0.2,False,False,False
+83641919_1921,What is the REGION?,PARTIAL,1.0,0.8359,0.9672,0.2,True,True,True
+83641919_1921,What is the DIVISION NAME?,Flint,1.0,0.7578,0.9516,0.2,False,False,True
+83641919_1921,What is the PARTIAL?,X,1.0,0.877,0.9754,0.2,True,True,True
+83641919_1921,What is the REPS?,13,1.0,0.834,0.9668,0.2,False,True,True
+83641919_1921,What is the REPS?,12,1.0,0.834,0.9668,0.2,True,True,True
+83641919_1921,What is the REPS?,13,1.0,0.834,0.9668,0.2,False,True,True
+83641919_1921,What is the IndLor Volume?,196/13,1.0,0.8418,0.9684,0.2,True,True,True
+83641919_1921,What is the Number of Stores?,16,1.0,0.834,0.9668,0.2,False,True,True
+83641919_1921,What is the TO?,S. P. ZOLOT,1.0,0.8496,0.9699,0.2,True,True,True
+83641919_1921,What is the FROM?,R. W. RICHARDSON,1.0,0.9043,0.9809,0.2,True,True,True
+83641919_1921,What is the SUBJECT?,OLD GOLD- LIGHT BOX 100'S PROGRESS REPORT,1.0,0.7969,0.9594,0.2,True,True,True
+83641919_1921,What is the DEC 21?,X,1.0,0.75,0.95,0.2,True,True,True
+83641919_1921,What is the Number of Stores?,142,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,237,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,102,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,39,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,184,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,32,1.0,0.834,0.9668,0.2,False,True,True
+83641919_1921,What is the Number of Stores?,40,1.0,0.834,0.9668,0.2,False,False,False
+83641919_1921,What is the Number of Stores?,31,1.0,0.834,0.9668,0.2,True,True,True
+83641919_1921,What is the Name of Account?,Emra,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,Walmart,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the SUBMISSION DATE?,OCT 05,1.0,0.6924,0.9385,0.2,False,False,False
+83641919_1921,What is the SUBMISSION DATE?,DEC 21,1.0,0.6924,0.9385,0.2,False,False,False
+83641919_1921,What is the SUBMISSION DATE?,NOV 16,1.0,0.6924,0.9385,0.2,True,True,True
+83641919_1921,What is the DIVISION NAME?,Detroit North,1.0,0.7578,0.9516,0.2,True,True,True
+83641919_1921,What is the DIVISION NAME?,Detroit East,1.0,0.7578,0.9516,0.2,True,True,True
+83641919_1921,What is the DIVISION NAME?,Grand Rapids,1.0,0.7578,0.9516,0.2,False,True,True
+83641919_1921,What is the DIVISION NAME?,Detroit South,1.0,0.7578,0.9516,0.2,True,True,True
+83641919_1921,What is the DIVISION NAME?,Detroit West,1.0,0.7578,0.9516,0.2,True,True,True
+83641919_1921,What is the Name of Account?,Quality Dairy,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,Bay Stations,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,Schmuckal Dil,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,Wilson Oil,1.0,0.8535,0.9707,0.2,False,True,True
+83641919_1921,What is the Name of Account?,Quik Stop,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,Forwards,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,Phil Flint,1.0,0.8535,0.9707,0.2,False,False,True
+83641919_1921,What is the Name of Account?,Arbor Rx,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,Imperial Oil,1.0,0.8535,0.9707,0.2,False,True,True
+83641919_1921,What is the Name of Account?,Speedy Q,1.0,0.8535,0.9707,0.2,True,True,True
+83641919_1921,What is the Name of Account?,Clark Gas,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,7- Eleven Southland,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,Ultra Diamond,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,Dairy Mart,1.0,0.8535,0.9707,0.2,False,False,False
+83641919_1921,What is the Name of Account?,Mobil Oil,1.0,0.8535,0.9707,0.2,False,True,True
+83641919_1921,What is the Name of Account?,ACA Amoco,1.0,0.8535,0.9707,0.2,False,True,True
+83772145,What is the TO?,JACK REILLY,1.0,0.8926,0.9785,0.2,True,True,True
+83772145,What is the FROM?,JIM DALEY,1.0,0.9336,0.9867,0.2,True,True,True
+83772145,What is the DATE?,"JANUARY 31, 1997",1.0,0.9473,0.9895,0.2,True,True,True
+83772145,What is the COMMENTS MESSAGE?,Jack,1.0,0.8477,0.9695,0.2,False,True,True
+83772145,What is the TELECOPY NO?,212/ 545- 3297,1.0,0.8711,0.9742,0.2,True,True,True
+83772145,What is the SHB Client Matter No?,LORI 45048,1.0,0.8594,0.9719,0.2,True,True,True
+83772145,What is the Special Instructions?,"If you experience any problems, please call extension 21000",1.0,0.7988,0.9598,0.2,True,True,True
+83772145,What is the COMMENTS MESSAGE?,"Per your request, attached is a memo regarding the process of labeling reviewed ",1.0,0.8477,0.9695,0.2,True,True,True
+83823750,What is the Date?,"November 11, 1997",1.0,0.9609,0.9922,0.2,True,True,True
+83823750,What is the To?,"Robert H. Shaw, Esq.",1.0,0.832,0.9664,0.2,True,True,True
+83823750,What is the Number of Pages this page included?,2,1.0,0.8867,0.9773,0.2,True,True,True
+83823750,What is the Company?,Lorillard Tobacco Company,1.0,0.6748,0.935,0.2,True,True,True
+83823750,What is the Sender?,Charles Duggan,1.0,0.8164,0.9633,0.2,True,True,True
+83823750,What is the Reference?,17560 -188,1.0,0.8574,0.9715,0.2,True,True,True
+83823750,What is the Fax Number?,910 -335- 7077,1.0,0.7432,0.9486,0.2,True,True,True
+83823750,What is the Voice Number?,910 -335- 7720,1.0,0.8496,0.9699,0.2,True,True,True
+83823750,What is the Sender Voice Number?,212 -450- 4785,1.0,0.8125,0.9625,0.2,True,True,True
+83823750,What is the Sender Fax Number?,212 -450 -5578,1.0,0.9082,0.9816,0.2,True,True,True
+83996357,What is the TO?,KELLI SCRUGGS,1.0,0.8359,0.9672,0.2,True,True,True
+83996357,What is the FROM?,LEONARD JONES,1.0,0.8965,0.9793,0.2,True,True,True
+83996357,What is the CC?,V. LOSITO M. TAHMASEB G. BAROODY L. STEVENS B. VON DER LIPPE D. Risling,1.0,0.8926,0.9785,0.2,True,True,True
+83996357,What is the PACKCARTON?,PACK,1.0,0.7148,0.943,0.2,True,True,True
+83996357,What is the REQUIREMENTS?,REDEMPTION RESULTS,1.0,0.7754,0.9551,0.2,True,True,True
+83996357,What is the JOB?,594,1.0,0.6914,0.9383,0.2,True,True,True
+83996357,What is the CODE ASSIGNED?,07809,1.0,0.8086,0.9617,0.2,True,True,True
+83996357,What is the EST REDEMPTION?,14%,1.0,0.8945,0.9789,0.2,True,True,True
+83996357,What is the BRANDS APPLICABLE?,OLD GOLD,1.0,0.8477,0.9695,0.2,True,True,True
+83996357,What is the MEDIA TYPE?,DIRECT MAIL,1.0,0.8848,0.977,0.2,True,True,True
+83996357,What is the COUPON ISSUE DATE?,10/ 4/ 99,1.0,0.793,0.9586,0.2,True,True,True
+83996357,What is the COUPON EXPIRATION DATE?,3/ 31/ 00,1.0,0.8828,0.9766,0.2,True,True,True
+83996357,What is the COUPON VALUE?,$1 00 OFF PACK,1.0,0.791,0.9582,0.2,True,True,True
+83996357,What is the GEOGRAPHICAL AREAS?,DISCOUNT SMOKERS OG GROUPS IANDII,1.0,0.8047,0.9609,0.2,True,True,True
+83996357,What is the CIRCULATION DATES?,OCTOBER 1999,1.0,0.9004,0.9801,0.2,True,True,True
+83996357,What is the CIRCULATION?,"201, 500",1.0,0.8398,0.968,0.2,False,True,True
+85240939,What is the NAME?,GEORGE R. TELFORD,1.0,0.8359,0.9672,0.2,True,True,True
+85240939,What is the TITLE?,Brand Manager,1.0,0.8262,0.9652,0.2,True,True,True
+85240939,What is the COMPANY?,Lorillard,1.0,0.8242,0.9648,0.2,True,True,True
+85240939,What is the ADDRESS?,"666 Fifth Avenue, New York, NY 10019",1.0,0.834,0.9668,0.2,True,True,True
+85240939,What is the PHONE?,(212) 841- 8787,1.0,0.7637,0.9527,0.2,True,True,True
+85240939,What is the CHECK ONE?,Please reserve a room for me at the Sheraton- Carlton,1.0,0.8516,0.9703,0.2,False,False,False
+85240939,What is the CHECK ONE?,X I will my own housing arrangements.,1.0,0.8516,0.9703,0.2,True,True,True
+85240939,What is the ARRIVAL DATE AND TIME?,2/18/80 7:00 P. M.,1.0,0.9102,0.982,0.2,True,True,True
+85240939,What is the DEPARTURE DATE AND TIME?,2/21/80 4:00 P. M.,1.0,0.8457,0.9691,0.2,True,True,True
+85240939,What is the Any questions?,Call Connie Drath or Carol Musgrave at 800/424- 9876.,1.0,0.71,0.942,0.2,True,True,True
+85629964,What is the CIGARETTE REPORT FORM?,YEAR:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,OVERWRAP:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,NICOTINE:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,TAR:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,NO. PER PACK,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,BRAND NAME:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,VAR. DESC:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,VARIETY UNIT SALES:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,(SEE EXPLANATION),1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,VARIETY DOLLAR SALES:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,CIG. LENGTH:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,FILTER LENGTH:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,FILTER TYPE:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,FLAVORING:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,PACK TYPE:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,IST MANUFACT. DATE:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,IST SALES DATE:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,LAST SOLD DATE:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,YEARLY SUMMARY:,1.0,0.8906,0.9781,0.2,False,False,False
+85629964,What is the CIGARETTE REPORT FORM?,CARBON MONO:,1.0,0.8906,0.9781,0.2,True,True,True
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- A- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- D- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- G- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- J- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- M- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- B- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- E- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- H- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- K- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- N- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- C- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- F- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- I- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,CAT- L- EXPENSES:,1.0,0.8125,0.9625,0.2,False,False,False
+85629964,What is the ADVERTISING EXPENDITURES SEE EXPLANATION?,TOTAL ADVERTISING EXPENDITURES:,1.0,0.8125,0.9625,0.2,True,True,True
+86075409_5410,What is the From?,Lynnette Stevens,1.0,0.9746,0.9949,0.2,True,True,True
+86075409_5410,What is the To?,Kelli Scruggs,1.0,0.8262,0.9652,0.2,True,True,True
+86075409_5410,What is the CC?,Vincent Losito George Baroody,1.0,0.9121,0.9824,0.2,True,True,True
+86075409_5410,What is the Circulation?,"APPROX 600. 000 AR. AZ.A K CA CO FL ID IA. CT, ME, MASS, MN, MT, NE,",1.0,0.6836,0.9367,0.2,True,True,True
+86075409_5410,What is the Don Kisling?,S. Tesh C. Hill,1.0,0.75,0.95,0.2,True,True,True
+86075409_5410,What is the Brands Applicable?,"Newport Parent, Lights. & 120's",1.0,0.834,0.9668,0.2,True,True,True
+86075409_5410,What is the Media Type?,Direct Mail,1.0,0.9258,0.9852,0.2,True,True,True
+86075409_5410,What is the Media Name?,Competitive 21- 34 years,1.0,0.9395,0.9879,0.2,True,True,True
+86075409_5410,What is the Coupon Issue Date?,4/ 14/ 00,1.0,0.7217,0.9443,0.2,True,True,True
+86075409_5410,What is the Coupon Expiration Date?,9 /30 00,1.0,0.8418,0.9684,0.2,True,True,True
+86075409_5410,What is the Coupon Value?,"NV, NM, NY ND, DK, OR, RL, SD, WA, DC, WY $1. 50 OFF PACK",1.0,0.8887,0.9777,0.2,True,True,True
+86075409_5410,What is the Pack and or Carton?,"NV, NM, NY ND, DK, OR, RL, SD, WA, DC, WY $1. 50 OFF PACK",1.0,0.8203,0.9641,0.2,True,True,True
+86075409_5410,What is the Signature of Initiator?,21- Jan 00,1.0,0.8477,0.9695,0.2,True,True,True
+86075409_5410,What is the FOR CONTROL USE ONLY?,Code Assigned,1.0,0.8047,0.9609,0.2,False,False,False
+86075409_5410,What is the FOR CONTROL USE ONLY?,Job Number,1.0,0.8047,0.9609,0.2,False,False,False
+86075409_5410,What is the FOR CONTROL USE ONLY?,Est. Redemption,1.0,0.8047,0.9609,0.2,True,True,True
+86075409_5410,What is the Code Assigned?,05787,1.0,0.8652,0.973,0.2,True,True,True
+86075409_5410,What is the Est Redemption?,13%,1.0,0.7852,0.957,0.2,True,True,True
+86079776_9777,What is the SPECIFICS?,Date/ Time:,1.0,0.7559,0.9512,0.2,False,False,False
+86079776_9777,What is the SPECIFICS?,Prepared By:,1.0,0.7559,0.9512,0.2,False,False,False
+86079776_9777,What is the SPECIFICS?,Milestone Presentation Date:,1.0,0.7559,0.9512,0.2,False,False,False
+86079776_9777,What is the SPECIFICS?,Estimated Creative Budget:,1.0,0.7559,0.9512,0.2,False,False,False
+86079776_9777,What is the SPECIFICS?,Concept:,1.0,0.7559,0.9512,0.2,False,False,False
+86079776_9777,What is the SPECIFICS?,Execution:,1.0,0.7559,0.9512,0.2,False,False,False
+86079776_9777,What is the SPECIFICS?,Media:,1.0,0.7559,0.9512,0.2,False,False,False
+86079776_9777,What is the SPECIFICS?,Est. Production Budget:,1.0,0.7559,0.9512,0.2,False,False,False
+86079776_9777,What is the SPECIFICS?,Project Title:,1.0,0.7559,0.9512,0.2,False,False,False
+86079776_9777,What is the SPECIFICS?,Matter Number:,1.0,0.7559,0.9512,0.2,False,False,False
+86079776_9777,What is the SPECIFICS?,Client Name:,1.0,0.7559,0.9512,0.2,True,True,True
+86079776_9777,What is the OBJECTIVE?,Why are we advertising? What do we plan to achieve?,1.0,0.7773,0.9555,0.2,False,True,True
+86079776_9777,What is the OBJECTIVE?,☐ Relationship-Building,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Competitive Blocking,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ New Product/Package Intro.,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Change Image Perception,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Retention,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Cross-Sell,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Direct Sale,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Other,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Acquisition,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Up-Sell,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Awareness,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Loyalty,1.0,0.7773,0.9555,0.2,False,False,False
+86079776_9777,What is the OBJECTIVE?,☐ Lead Generation,1.0,0.7773,0.9555,0.2,True,True,True
+86079776_9777,What is the TARGET?,To whom are we talking? Who is the primary target? Is there a secondary target? ,1.0,0.8594,0.9719,0.2,True,True,True
+86079776_9777,What is the COMMUNICATION?,What is the single most important message/idea we are trying to communicate? Wha,1.0,0.7383,0.9477,0.2,False,False,False
+86079776_9777,What is the COMMUNICATION?,What is the key benefit to the target? What's in it for the reader?,1.0,0.7383,0.9477,0.2,False,False,True
+86079776_9777,What is the COMMUNICATION?,Is there an offer/call to action? What are we offering the target to persuade hi,1.0,0.7383,0.9477,0.2,False,False,False
+86079776_9777,What is the COMMUNICATION?,What would we like our target to think? What would our target say after being ex,1.0,0.7383,0.9477,0.2,True,True,True
+86079776_9777,What is the Date Time?,10/30/98 1:46 PM,1.0,0.71,0.942,0.2,True,True,True
+86079776_9777,What is the Why are we advertising What do we plan to achieve?,☐ Trial,1.0,0.8496,0.9699,0.2,True,True,True
+86220490,What is the To?,Mike Mozina,1.0,0.9004,0.9801,0.2,True,True,True
+86220490,What is the Firm?,MSA,1.0,0.8535,0.9707,0.2,True,True,True
+86220490,What is the FAX?,Autodial,1.0,0.8164,0.9633,0.2,True,True,True
+86220490,What is the From?,Susan Smith,1.0,0.6738,0.9348,0.2,True,True,True
+86220490,What is the Date?,8/ 31/ 98,1.0,0.7988,0.9598,0.2,True,True,True
+86220490,What is the FAX?,335- 7733,1.0,0.8164,0.9633,0.2,False,True,True
+86220490,What is the Phone?,335- 7150,1.0,0.7246,0.9449,0.2,True,True,True
+86220490,What is the Pages?,3 (including this cover page),1.0,0.8242,0.9648,0.2,True,True,True
+86230203_0206,What is the TO?,K. A. Sparrow,1.0,0.8555,0.9711,0.2,True,True,True
+86230203_0206,What is the FROM?,F. Strickland,1.0,0.8926,0.9785,0.2,True,True,True
+86230203_0206,What is the SUBJECT?,MAVERICK SPECIALS- PROGRESS REPORT,1.0,0.7617,0.9523,0.2,True,True,True
+86230203_0206,What is the DEC 13?,X,1.0,0.7012,0.9402,0.2,True,True,True
+86230203_0206,What is the REGION?,FULL,1.0,0.7773,0.9555,0.2,False,False,False
+86230203_0206,What is the REGION?,PARTIAL,1.0,0.7773,0.9555,0.2,True,True,True
+86230203_0206,What is the DIVISION?,DIVISION:,1.0,0.7988,0.9598,0.2,False,False,False
+86230203_0206,What is the DIVISION?,DIVISION NAME:,1.0,0.7988,0.9598,0.2,False,False,False
+86230203_0206,What is the DIVISION?,DIVISION NAME:,1.0,0.7988,0.9598,0.2,False,False,False
+86230203_0206,What is the DIVISION?,DIVISION NAME:,1.0,0.7988,0.9598,0.2,False,False,False
+86230203_0206,What is the DIVISION?,DIVISION NAME:,1.0,0.7988,0.9598,0.2,False,False,False
+86230203_0206,What is the DIVISION?,DIVISION NAME:,1.0,0.7988,0.9598,0.2,False,False,False
+86230203_0206,What is the DIVISION?,FULL,1.0,0.7988,0.9598,0.2,False,False,False
+86230203_0206,What is the DIVISION?,PARTIAL,1.0,0.7988,0.9598,0.2,True,True,True
+86230203_0206,What is the FULL?,x,1.0,0.6982,0.9396,0.2,True,True,True
+86230203_0206,What is the NAME OF ACCOUNT?,Seyle,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NAME OF ACCOUNT?,Dantzlen,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NAME OF ACCOUNT?,Econ,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,180,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,130,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,20,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,19,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,18,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,18,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,17,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,16,1.0,0.8574,0.9715,0.2,True,True,True
+86230203_0206,What is the NAME OF ACCOUNT?,K&B,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NAME OF ACCOUNT?,Delchamps,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NAME OF ACCOUNT?,Litco,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,85,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,39,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,36,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,36,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,23,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,23,1.0,0.8574,0.9715,0.2,False,False,False
+86230203_0206,What is the NO OF STORES?,22,1.0,0.8574,0.9715,0.2,False,True,True
+86230203_0206,What is the SUBMISSION DATE?,DEC 13,1.0,0.8613,0.9723,0.2,False,False,False
+86230203_0206,What is the SUBMISSION DATE?,FEB 24,1.0,0.8613,0.9723,0.2,False,False,False
+86230203_0206,What is the SUBMISSION DATE?,APR 4,1.0,0.8613,0.9723,0.2,False,False,False
+86230203_0206,What is the SUBMISSION DATE?,JAN 25,1.0,0.8613,0.9723,0.2,True,True,True
+86230203_0206,What is the NAME OF ACCOUNT?,Winn Dixie,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NAME OF ACCOUNT?,Schwegmann,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NAME OF ACCOUNT?,Aurry Greer,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NAME OF ACCOUNT?,Double,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NAME OF ACCOUNT?,Huber Oil,1.0,0.8848,0.977,0.2,False,False,False
+86230203_0206,What is the NAME OF ACCOUNT?,Morris Corp,1.0,0.8848,0.977,0.2,True,True,True
+86230203_0206,What is the NAME OF ACCOUNT?,Southeast Foods,1.0,0.8848,0.977,0.2,False,True,True
+86230203_0206,What is the NAME OF ACCOUNT?,Compac Foods,1.0,0.8848,0.977,0.2,False,True,True
+86230203_0206,What is the NAME OF ACCOUNT?,Bayou Foods,1.0,0.8848,0.977,0.2,False,True,True
+86236474_6476,What is the TO?,Mrs. K. A. Sparrow,1.0,0.9219,0.9844,0.2,True,True,True
+86236474_6476,What is the FROM?,R. G. Ryan,1.0,0.9355,0.9871,0.2,True,True,True
+86236474_6476,What is the JUNE7?,☑,1.0,0.75,0.95,0.2,False,False,False
+86236474_6476,What is the SUBMISSION DATE?,JUNE7,1.0,0.8945,0.9789,0.2,False,False,False
+86236474_6476,What is the SUBMISSION DATE?,AUG.2,1.0,0.8945,0.9789,0.2,False,False,False
+86236474_6476,What is the SUBMISSION DATE?,OCT.7,1.0,0.8945,0.9789,0.2,True,True,True
+86236474_6476,What is the EFFECTIVENESS OF DISTRIBUTION ALLOWANCE?,DIRECT ACCOUNT/ WHOLESALERS:,1.0,0.8633,0.9727,0.2,True,True,True
+86236474_6476,What is the EFFECTIVENESS OF DISTRIBUTION ALLOWANCE?,DIRECT ACCOUNT CHAINS:,1.0,0.8633,0.9727,0.2,True,True,True
+86236474_6476,What is the EFFECTIVENESS OF DISTRIBUTION ALLOWANCE?,NON- DIRECT ACCOUNT CHAINS:,1.0,0.8633,0.9727,0.2,True,True,True
+86236474_6476,What is the DIRECT ACCOUNT WHOLESALERS?,Distribution allowance was very effective in accomplishing our objectives. All a,1.0,0.8223,0.9645,0.2,True,True,True
+86236474_6476,What is the DIRECT ACCOUNT CHAINS?,Eagle Foods is the only Void.,1.0,0.8379,0.9676,0.2,True,True,True
+86236474_6476,What is the NON DIRECT ACCOUNT CHAINS?,Reception from these accounts is most positive with a solid incentitive to purch,1.0,0.8047,0.9609,0.2,True,True,True
+86236474_6476,What is the EFFECTIVENESS OF THE RETAIL 1 00 OFF CARTON DISTRIBUTION ALLOWANCE?,Has been most helpful in acquiring desireable distribution when needed by Sales ,1.0,0.8223,0.9645,0.2,True,True,True
+86236474_6476,What is the PROMOTIONAL ACTIVITY?,40c OFF PACK- GENERAL MARKET:,1.0,0.8379,0.9676,0.2,True,True,True
+86236474_6476,What is the 40c OFF PACK GENERAL MARKET?,The 40c off promotions continue to be well received at the retail stores and by ,1.0,0.8203,0.9641,0.2,True,True,True
+86244113,What is the BRAND?,STYLE LIGHT 100'S,1.0,0.6963,0.9393,0.2,True,True,True
+86244113,What is the BRAND?,STYLE LIGHT MENTHOL 100'S,1.0,0.6963,0.9393,0.2,True,True,True
+86244113,What is the BRAND?,STYLE LIGHT BOX 100'S,1.0,0.6963,0.9393,0.2,True,True,True
+86244113,What is the BRAND?,STYLE MEN. LIGHT BOX 100'S,1.0,0.6963,0.9393,0.2,True,True,True
+86244113,What is the BRAND?,STYLE SLIM LIGHT 100's,1.0,0.6963,0.9393,0.2,True,True,True
+86244113,What is the BRAND?,STYLE SLIM MEN. LT. 100's,1.0,0.6963,0.9393,0.2,True,True,True
+86244113,What is the NOTE?,REPORT STYLE INVENTORY ONLY. SUBMIT REPORT ONLY IF STYLE IS STILL ON HAND IN THI,1.0,0.7041,0.9408,0.2,True,True,True
+86244113,What is the CC?,"REGIONAL SALES MANAGER, ALL DIVISIONS SERVICED BY THIS ACCOUNT.",1.0,0.7441,0.9488,0.2,True,True,True
+86263525,What is the DATE?,2 /15 /90,1.0,0.7793,0.9559,0.2,False,True,True
+86263525,What is the DATE?,4 /18 /90,1.0,0.7793,0.9559,0.2,False,True,True
+86263525,What is the DATE?,7 /25 /90,1.0,0.7793,0.9559,0.2,True,True,True
+86263525,What is the COST CENTER NUMBER?,141,1.0,0.9082,0.9816,0.2,True,True,True
+86263525,What is the RETENTION  RECOMMENDATION FILE REORGANIZED AND RE LABELED BY?,/A,1.0,0.877,0.9754,0.2,True,True,True
+86263525,What is the BOXES CREATED FOR HARD COPY PERMANENT RETENTION RECORDS BY?,N,1.0,0.8984,0.9797,0.2,False,False,False
+86263525,What is the BOXES CREATED FOR HARD COPY PERMANENT RETENTION RECORDS BY?,/A,1.0,0.8984,0.9797,0.2,True,True,True
+86263525,What is the DEPARTMENT NAME?,SCIENCE & TECHNOLOGY,1.0,0.8105,0.9621,0.2,True,True,True
+86263525,What is the INDEX BINDERS CONSOLIDATED BY?,N /A,1.0,0.8555,0.9711,0.2,True,True,True
+86263525,What is the INDEX BINDER RE LABELED BY?,Mallery,1.0,0.9102,0.982,0.2,True,True,True
+86263525,What is the RECORDS RETENTION SCHEDULE PLACED IN INDEX BINDER AND IN FILE BY?,Wayne Boughan,1.0,0.9277,0.9855,0.2,True,True,True
+86263525,What is the RECORDS TRANSFER INVENTORY FORMS UPDATED BY?,Wayne Baughan,1.0,0.8887,0.9777,0.2,True,True,True
+86328049_8050,What is the Name?,Ken Forrest,1.0,0.7656,0.9531,0.2,True,True,True
+86328049_8050,What is the Name?,Tom Frederick,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Tom Griffin,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Ever Hurwitz,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Barry Levin/ Curl Caton,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Barbara Robbins,1.0,0.7656,0.9531,0.2,False,True,True
+86328049_8050,What is the Name?,Greg Stone/Ron Olson,1.0,0.7656,0.9531,0.2,False,True,True
+86328049_8050,What is the Name?,Bill Allinder/Jeff Nelson,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Steve Krigbaum,1.0,0.7656,0.9531,0.2,False,False,True
+86328049_8050,What is the Name?,James Wilson,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Eric Sarner/ Doug Flemming/,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Peter Mckenna,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Thomas McKim,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,D. Scott Wise,1.0,0.7656,0.9531,0.2,False,False,True
+86328049_8050,What is the Pages Including Cover?,4,1.0,0.75,0.95,0.2,True,True,True
+86328049_8050,What is the Original to follow in mail?,Yes,1.0,0.8477,0.9695,0.2,False,False,False
+86328049_8050,What is the Original to follow in mail?,No,1.0,0.8477,0.9695,0.2,True,True,True
+86328049_8050,What is the No?,☑,1.0,0.8008,0.9602,0.2,False,False,False
+86328049_8050,What is the Name?,Tom Stoever,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Judy Bernstein- Gaeta,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Dal Burton,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Name?,Andy McGaan,1.0,0.7656,0.9531,0.2,False,False,False
+86328049_8050,What is the Telecopier Nos?,(804) 788- 8218 (804) 788- 8219 (804) 788- 8669,1.0,0.8359,0.9672,0.2,True,True,True
+86328049_8050,What is the FAX NO?,212- 403- 2211,1.0,0.8594,0.9719,0.2,True,True,True
+86328049_8050,What is the FAX NO?,312- 558- 5700,1.0,0.8594,0.9719,0.2,False,False,True
+86328049_8050,What is the FAX NO?,617- 523- 1231,1.0,0.8594,0.9719,0.2,False,False,True
+86328049_8050,What is the FAX NO?,202- 342- 5999,1.0,0.8594,0.9719,0.2,False,True,True
+86328049_8050,What is the FAX NOc?,415- 772- 6268,1.0,0.8535,0.9707,0.2,True,True,True
+86328049_8050,What is the FAX NOv?,212- 403- 2033,1.0,0.8848,0.977,0.2,False,True,True
+86328049_8050,What is the FAX NOv?,213- 687- 3702,1.0,0.8848,0.977,0.2,False,False,False
+86328049_8050,What is the FAX NOv?,816- 421- 2708,1.0,0.8848,0.977,0.2,False,False,True
+86328049_8050,What is the FAX NOv?,917- 663- 5593,1.0,0.8848,0.977,0.2,False,False,False
+86328049_8050,What is the FAX NOv?,303- 832- 0428,1.0,0.8848,0.977,0.2,False,False,False
+86328049_8050,What is the FAX NOv?,202- 942- 5999,1.0,0.8848,0.977,0.2,False,True,True
+86328049_8050,What is the FAX NOv?,404- 581- 8330,1.0,0.8848,0.977,0.2,False,False,True
+86328049_8050,What is the FAX NOv?,312- 861- 2200,1.0,0.8848,0.977,0.2,False,False,False
+86328049_8050,What is the FAX NOv?,336- 335- 7707,1.0,0.8848,0.977,0.2,False,False,False
+86328049_8050,What is the FAX NOv?,212- 735- 2000,1.0,0.8848,0.977,0.2,True,True,True
+86328049_8050,What is the FAX NOv?,336- 741- 0671,1.0,0.8848,0.977,0.2,False,False,False
+86328049_8050,What is the FAX NO?,212- 450- 4800,1.0,0.8594,0.9719,0.2,False,True,True
+87086073,What is the DATE?,"August 14, 1990",1.0,0.8281,0.9656,0.2,True,True,True
+87086073,What is the STRUCTURE?,CH3CH2O OH,1.0,0.8223,0.9645,0.2,True,True,True
+87086073,What is the COMMENTS?,This ethoxy substitued aromatic falls into class III.,1.0,0.7227,0.9445,0.2,True,True,True
+87086073,What is the COMPOUND NAME?,Vanitrope,1.0,0.8828,0.9766,0.2,True,True,True
+87086073,What is the ESTIMATED TOXICITY CLASS?,III,1.0,0.8477,0.9695,0.2,True,True,True
+87086073,What is the LORILLARO COMPOUND CODE NUMBER?,B134,1.0,0.9023,0.9805,0.2,True,True,True
+87093315_87093318,What is the Date?,3/14/90,1.0,0.8535,0.9707,0.2,True,True,True
+87093315_87093318,What is the on?,2/15/90,0.0,0.7412,0.1482,0.2,False,False,False
+87093315_87093318,What is the BLEND?,Attached,1.0,0.7578,0.9516,0.2,True,True,True
+87093315_87093318,What is the CASTING?,None,1.0,0.749,0.9498,0.2,True,True,True
+87093315_87093318,What is the RECASING?,Attached,1.0,0.832,0.9664,0.2,True,True,True
+87093315_87093318,What is the MENIHOL?,None,1.0,0.6553,0.9311,0.2,True,True,True
+87093315_87093318,What is the Filters?,Kind,1.0,0.8633,0.9727,0.2,False,False,False
+87093315_87093318,What is the Filters?,Rod Length,1.0,0.8633,0.9727,0.2,False,False,False
+87093315_87093318,What is the Filters?,Pressure Drop,1.0,0.8633,0.9727,0.2,False,False,False
+87093315_87093318,What is the Filters?,Circumference,1.0,0.8633,0.9727,0.2,False,False,False
+87093315_87093318,What is the Filters?,Weight,1.0,0.8633,0.9727,0.2,False,False,False
+87093315_87093318,What is the Filters?,Plast.,1.0,0.8633,0.9727,0.2,False,False,False
+87093315_87093318,What is the Filters?,Plug Wrap,1.0,0.8633,0.9727,0.2,True,True,True
+87093315_87093318,What is the Filters?,Plug Wrap Por.,1.0,0.8633,0.9727,0.2,True,True,True
+87093315_87093318,What is the Filters?,Comb. Wrap,1.0,0.8633,0.9727,0.2,True,True,True
+87093315_87093318,What is the Filters?,Comb. Wrap Por.,1.0,0.8633,0.9727,0.2,True,True,True
+87093315_87093318,What is the Cigarettes?,Maker,1.0,0.7314,0.9463,0.2,False,False,False
+87093315_87093318,What is the Cigarettes?,Length,1.0,0.7314,0.9463,0.2,False,False,False
+87093315_87093318,What is the Cigarettes?,Filter Length,1.0,0.7314,0.9463,0.2,False,False,False
+87093315_87093318,What is the Cigarettes?,Circumference,1.0,0.7314,0.9463,0.2,False,False,False
+87093315_87093318,What is the Cigarettes?,Weight,1.0,0.7314,0.9463,0.2,False,False,False
+87093315_87093318,What is the Cigarettes?,Paper,1.0,0.7314,0.9463,0.2,False,False,False
+87093315_87093318,What is the Cigarettes?,Tip. Paper,1.0,0.7314,0.9463,0.2,False,False,False
+87093315_87093318,What is the Cigarettes?,Tip. Paper Por.,1.0,0.7314,0.9463,0.2,False,False,False
+87093315_87093318,What is the Cigarettes?,Glue Roller,1.0,0.7314,0.9463,0.2,False,False,False
+87093315_87093318,What is the Cigarettes?,Air Dilution,1.0,0.7314,0.9463,0.2,True,True,True
+87093315_87093318,What is the Maker?,MK 8,1.0,0.7031,0.9406,0.2,True,True,True
+87093315_87093318,What is the Length?,99.0 mm,1.0,0.75,0.95,0.2,True,True,True
+87093315_87093318,What is the Circumference?,24.8 mm,1.0,0.7812,0.9563,0.2,True,True,True
+87093315_87093318,What is the Weight?,78.0 g / 100,1.0,0.7559,0.9512,0.2,True,True,True
+87093315_87093318,What is the Paper?,81- 01- 07,1.0,0.8418,0.9684,0.2,True,True,True
+87093315_87093318,What is the Kind?,"3.3/ 35,000",1.0,0.6807,0.9361,0.2,False,False,False
+87093315_87093318,What is the Kind?,OG Lt.,1.0,0.6807,0.9361,0.2,True,True,True
+87093315_87093318,What is the Circumference?,24.45 mm,1.0,0.7812,0.9563,0.2,True,True,True
+87093315_87093318,What is the Weight?,75.3 30g / 100,1.0,0.7559,0.9512,0.2,False,True,True
+87093315_87093318,What is the Plast?,7 % Kent,1.0,0.8359,0.9672,0.2,True,True,True
+87093315_87093318,What is the FINAL FLAVOR?,None,1.0,0.8945,0.9789,0.2,True,True,True
+87093315_87093318,What is the Section B?,mm,1.0,0.8672,0.9734,0.2,True,True,True
+87093315_87093318,What is the Tip Paper Por?,430,1.0,0.8809,0.9762,0.2,True,True,True
+87093315_87093318,What is the Glue Roller?,G,1.0,0.6855,0.9371,0.2,True,True,True
+87093315_87093318,What is the Labels?,White,1.0,0.793,0.9586,0.2,True,True,True
+87093315_87093318,What is the Closures?,Blue,1.0,0.8633,0.9727,0.2,True,True,True
+87093315_87093318,What is the Tear Tape?,White,1.0,0.6475,0.9295,0.2,True,True,True
+87093315_87093318,What is the Cartons?,White,1.0,0.8789,0.9758,0.2,True,True,True
+87093315_87093318,What is the Making  Packing?,James,1.0,0.7559,0.9512,0.2,True,True,True
+87093315_87093318,What is the Sample Requistion Form 02 20 06?,James,1.0,0.6797,0.9359,0.2,True,True,True
+87093315_87093318,What is the Filter Production?,MFG.,1.0,0.8965,0.9793,0.2,True,True,True
+87093315_87093318,What is the Wrapping?,Labels,1.0,0.6533,0.9307,0.2,False,False,False
+87093315_87093318,What is the Wrapping?,Closures,1.0,0.6533,0.9307,0.2,False,False,False
+87093315_87093318,What is the Wrapping?,Tear Tape,1.0,0.6533,0.9307,0.2,False,False,False
+87093315_87093318,What is the Wrapping?,Cartons,1.0,0.6533,0.9307,0.2,False,False,False
+87093315_87093318,What is the Wrapping?,Markings,1.0,0.6533,0.9307,0.2,True,True,True
+87093315_87093318,What is the Markings?,Sample No. on each Carton,1.0,0.7988,0.9598,0.2,True,True,True
+87093315_87093318,What is the Requirements?,Laboratory Other,1.0,0.8281,0.9656,0.2,True,True,True
+87093315_87093318,What is the Laboratory?,Mainstream Smoke Analysis,1.0,0.7363,0.9473,0.2,False,True,True
+87093315_87093318,What is the Sample No?,1194- 90,1.0,0.8496,0.9699,0.2,True,True,True
+87093315_87093318,What is the Type of Cigarette?,100 mm Filter,1.0,0.6157,0.9231,0.2,True,True,True
+87093315_87093318,What is the Batch Size?,47.5 lbs.,1.0,0.8652,0.973,0.2,True,True,True
+87093315_87093318,What is the Original Request Made By?,J. H. Bell,1.0,0.9043,0.9809,0.2,True,True,True
+87093315_87093318,What is the Purpose of Sample?,Cigarette Modification B- 451,1.0,0.6572,0.9314,0.2,True,True,True
+87093315_87093318,What is the Sample Specifications Written By?,C. W. Lassiter,1.0,0.8789,0.9758,0.2,True,True,True
+87093315_87093318,What is the Filter Length?,27 mm,1.0,0.7754,0.9551,0.2,True,True,True
+87093315_87093318,What is the Tip Paper?,25- 04- 07,1.0,0.8594,0.9719,0.2,False,False,False
+87093315_87093318,What is the Tip Paper?,67 mm White,1.0,0.8594,0.9719,0.2,False,True,True
+87093315_87093318,What is the Air Dilution?,13.0 %,1.0,0.8789,0.9758,0.2,True,True,True
+87093315_87093318,What is the Section A?,27 mm,1.0,0.8574,0.9715,0.2,True,True,True
+87093315_87093318,What is the Section A?,"3.3/ 35,000",1.0,0.8574,0.9715,0.2,False,False,False
+87093315_87093318,What is the Section A?,OG Lt.,1.0,0.8574,0.9715,0.2,False,False,False
+87093315_87093318,What is the Section A?,108 mm,1.0,0.8574,0.9715,0.2,True,True,True
+87093315_87093318,What is the Section A?,400 mm,1.0,0.8574,0.9715,0.2,True,True,True
+87093315_87093318,What is the Section A?,24.45 mm,1.0,0.8574,0.9715,0.2,True,True,True
+87093315_87093318,What is the Section A?,75.3 30g / 100,1.0,0.8574,0.9715,0.2,False,False,False
+87093315_87093318,What is the Section A?,7 % Kent,1.0,0.8574,0.9715,0.2,False,False,False
+87093315_87093318,What is the Section A?,84- 52- 28,1.0,0.8574,0.9715,0.2,False,False,False
+87093315_87093318,What is the Section A?,655,1.0,0.8574,0.9715,0.2,False,True,True
+87093315_87093318,What is the Rod Length?,108 mm,1.0,0.8633,0.9727,0.2,True,True,True
+87093315_87093318,What is the Pressure Drop?,400 mm,1.0,0.873,0.9746,0.2,True,True,True
+87093315_87093318,What is the Plug Wrap?,84- 52- 28,1.0,0.7988,0.9598,0.2,False,True,True
+87093315_87093318,What is the Plug Wrap Por?,655,1.0,0.8047,0.9609,0.2,True,True,True
+87093315_87093318,What is the Tobacco Blend?,Lassiter/ Douglas,1.0,0.8926,0.9785,0.2,True,True,True
+87093315_87093318,What is the Laboratory Other?,1 Tray,1.0,0.7676,0.9535,0.2,True,True,True
+87125460,What is the APPROVALS?,8/ 7/ 87,1.0,0.7676,0.9535,0.2,True,True,True
+87125460,What is the DATE?,8/ 7/ 87,1.0,0.8496,0.9699,0.2,False,True,True
+87125460,What is the DATE?,08/ 14/ 87,1.0,0.8496,0.9699,0.2,True,True,True
+87125460,What is the STUDY NAME?,Induction of Hepatic Enzymes in rats (B202),1.0,0.8281,0.9656,0.2,True,True,True
+87125460,What is the STUDY NUMBER?,I- 7016. 401,1.0,0.8848,0.977,0.2,True,True,True
+87125460,What is the INITIATION DATE?,"October 27, 1986",1.0,0.7793,0.9559,0.2,True,True,True
+87125460,What is the DATE OF FINAL REPORT?,"February 26, 1987",1.0,0.8887,0.9777,0.2,True,True,True
+87125460,What is the PART OF FINAL REPORT TO BE AMENDED EXACT LOCATION?,Page 14 and Table 4,1.0,0.8906,0.9781,0.2,True,True,True
+87125460,What is the REASON FOR THE AMENDMENT?,Request from sponsor,1.0,0.8242,0.9648,0.2,True,True,True
+87125460,What is the AMENDMENT Attach additional sheets as necessary?,see attached,1.0,0.8789,0.9758,0.2,True,True,True
+87137840,What is the DATE?,03 /02 /90,1.0,0.9238,0.9848,0.2,True,True,True
+87137840,What is the DATES?,03 /01 /90,1.0,0.8945,0.9789,0.2,True,True,True
+87137840,What is the CONDITION OF SHIPMENT?,GOOD,1.0,0.8613,0.9723,0.2,True,True,True
+87137840,What is the TA?,T07281A,1.0,0.8125,0.9625,0.2,True,True,True
+87137840,What is the SPONSORS NAME?,Lorillard,1.0,0.8359,0.9672,0.2,True,True,True
+87137840,What is the LOT?,012590,1.0,0.875,0.975,0.2,True,True,True
+87137840,What is the NO OF CONTAINERS?,One,1.0,0.9004,0.9801,0.2,True,True,True
+87137840,What is the TEST ARTICLE IDENTIFICATION?,B220,1.0,0.8789,0.9758,0.2,True,True,True
+87137840,What is the SHIPPED VIA?,Direct Exress,1.0,0.875,0.975,0.2,True,True,True
+87137840,What is the PHYSICAL DESCRIPTION?,Clear brown liquid,1.0,0.8633,0.9727,0.2,True,True,True
+87137840,What is the GROSS WEIGHT?,Not provided,1.0,0.8477,0.9695,0.2,True,True,True
+87137840,What is the NET WEIGHT if provided?,100 g,1.0,0.8438,0.9688,0.2,True,True,True
+87137840,What is the EXPIRATION DATE?,Not provided,1.0,0.8418,0.9684,0.2,True,True,True
+87137840,What is the SPECIAL HANDLING REQUIREMENTS?,Store refrigerated in dark.,1.0,0.8535,0.9707,0.2,True,True,True
+87137840,What is the STUDY DIRECTOR DEPARTMENT?,Ray David,1.0,0.8242,0.9648,0.2,True,True,True
+87147607,What is the VENDOR?,"Piedmont Research Laboratory 2748 Patterson Ave., Greensboro,",1.0,0.916,0.9832,0.2,True,True,True
+87147607,What is the TERMS?,27407 NET 15 F. O. B. N/A VIA N/A,1.0,0.7227,0.9445,0.2,True,True,True
+87147607,What is the DESCRIPTION?,This is your authorization to prepare cigarette smoke condensate according to th,1.0,0.8164,0.9633,0.2,True,True,True
+87147607,What is the DATE?,"April 19, 1988",1.0,0.7363,0.9473,0.2,True,True,True
+87147607,What is the Prev?,or Recommended Supplier,1.0,0.6914,0.9383,0.2,True,True,True
+87147607,What is the ACCT NO?,4111,1.0,0.9023,0.9805,0.2,True,True,True
+87147607,What is the DEPT NO?,8700,1.0,0.9082,0.9816,0.2,True,True,True
+87147607,What is the SHIP TO DEPT BRANCH?,Lorillard Research Center,1.0,0.6152,0.923,0.2,False,False,False
+87147607,What is the SHIP TO DEPT BRANCH?,N. A. Thaggard,1.0,0.6152,0.923,0.2,True,True,True
+87147607,What is the DATE WANTED?,As required,1.0,0.9062,0.9813,0.2,True,True,True
+87332450,What is the Telephone?,(615) ) 638- 5532,1.0,0.7031,0.9406,0.2,True,True,True
+87332450,What is the FAX?,(615) ) 638- 6458,1.0,0.7637,0.9527,0.2,True,True,True
+87332450,What is the Advance Registration Fee?,$135 00,1.0,0.8594,0.9719,0.2,True,True,True
+87332450,What is the Late Registration Fee?,$150 00,1.0,0.7695,0.9539,0.2,True,True,True
+87332450,What is the Ground Transportation round trip?,$ 30. 00,1.0,0.9004,0.9801,0.2,True,True,True
+87332450,What is the Mail to?,"Dr. Phil P. Hunter U. T. Tobacco Experiment Station Route 5 Box 113 Greeneville,",1.0,0.7734,0.9547,0.2,True,True,True
+87428306,What is the pH?,The pH of a 50 % concentration of A221 in water was theoretically calculated to ,1.0,0.75,0.95,0.2,True,True,True
+87428306,What is the SOLUBILITY?,"MUTAGENICITY SOLVENTS A221 is soluble EtOH at 0.2 g/ ml, with stirring, at room ",1.0,0.7949,0.959,0.2,True,True,True
+87428306,What is the ORAL?,"A221 forms a solution in corn oil at 0.5 g/ 0.5 mL, with stirring at room temper",1.0,0.8164,0.9633,0.2,True,True,True
+87428306,What is the LRC FILE NUMBER?,A221,1.0,0.6064,0.9213,0.2,True,True,True
+87428306,What is the PHYSICAL STATE?,A crystalline solid at room temperature which melts at > 56 C.,1.0,0.6797,0.9359,0.2,True,True,True
+87428306,What is the SPECIFIC GRAVITY?,Not Determined.,1.0,0.8535,0.9707,0.2,True,True,True
+87428306,What is the ACUTE CARDIOVASCULAR?,A221 is insoluble for this procedure. Reference BC30- 38,1.0,0.5698,0.914,0.2,True,True,True
+87428306,What is the STORAGE RECOMMENDATIONS?,Refrigerate in an amber glass bottle at no more than 8 C.,1.0,0.875,0.975,0.2,True,True,True
+87428306,What is the COMPOUND SENSITIVE TO?,☐ AIR,1.0,0.6855,0.9371,0.2,False,False,False
+87428306,What is the COMPOUND SENSITIVE TO?,☐ HEAT,1.0,0.6855,0.9371,0.2,False,False,False
+87428306,What is the COMPOUND SENSITIVE TO?,☐ MOISTURE,1.0,0.6855,0.9371,0.2,False,False,False
+87428306,What is the COMPOUND SENSITIVE TO?,☐ OTHER,1.0,0.6855,0.9371,0.2,True,True,True
+87528321,What is the Change?,X,1.0,0.7812,0.9563,0.2,False,True,True
+87528321,What is the Other?,X,1.0,0.6465,0.9293,0.2,True,True,True
+87528321,What is the Routine?,X,1.0,0.8496,0.9699,0.2,True,True,True
+87528321,What is the Page?,1 of 1,1.0,0.8809,0.9762,0.2,True,True,True
+87528321,What is the Date?,B-17-88,1.0,0.7617,0.9523,0.2,False,True,True
+87528321,What is the Change?,8410059,1.0,0.7812,0.9563,0.2,True,True,True
+87528321,What is the Date Prepared?,8-17-88,1.0,0.8262,0.9652,0.2,True,True,True
+87528321,What is the RFC?,880029,1.0,0.8398,0.968,0.2,True,True,True
+87528321,What is the DATE?,8-17-88,1.0,0.7695,0.9539,0.2,True,True,True
+87528321,What is the Proposed Effective Date?,9/8/88,1.0,0.8652,0.973,0.2,True,True,True
+87528321,What is the ORIGINATOR Name?,Dan Straka,1.0,0.8535,0.9707,0.2,True,True,True
+87528321,What is the Received By?,D. Marsh,1.0,0.6709,0.9342,0.2,True,True,True
+87528321,What is the Department Name and Location?,611- 13 3rd Floor,1.0,0.7559,0.9512,0.2,True,True,True
+87528321,What is the Description of Problem?,The current specifications for glass mat and slit glass mat can be made more acc,1.0,0.8203,0.9641,0.2,True,True,True
+87528321,What is the Glass Mat?,Delete C- glass from Iten description. Change glass softening point to 756 + / -,1.0,0.8164,0.9633,0.2,True,True,True
+87528321,What is the slit Glass Mat?,Delete C- glass from item description Change bobbins per stack to 47 from 45. Ad,1.0,0.7812,0.9563,0.2,True,True,True
+87528321,What is the Proposed Solution?,Change the current MSS specifications as outlined above.,1.0,0.8359,0.9672,0.2,True,True,True
+87528380,What is the FOR?,"Metal ""Pack"" Plaque",0.0,0.7871,0.1574,0.2,False,True,True
+87528380,What is the DATE?,"October 16, 1987",1.0,0.9219,0.9844,0.2,True,True,True
+87528380,What is the TO?,Lorillard Corporation,1.0,0.8281,0.9656,0.2,True,True,True
+87528380,What is the ADDRESS?,666 Fifth Avenue,1.0,0.8613,0.9723,0.2,True,True,True
+87528380,What is the CITY?,New York,1.0,0.7988,0.9598,0.2,True,True,True
+87528380,What is the STATE?,New York 10103,1.0,0.8027,0.9605,0.2,True,True,True
+87528380,What is the Attn?,Mr. Robert Kennedy,1.0,0.7129,0.9426,0.2,True,True,True
+87528380,What is the ITEM?,Harley Davidson Metal Plaque,1.0,0.7002,0.94,0.2,True,True,True
+87528380,What is the MATERIAL?,STEEL ☐,1.0,0.8301,0.966,0.2,False,False,False
+87528380,What is the MATERIAL?,ALUMINUM,1.0,0.8301,0.966,0.2,False,False,False
+87528380,What is the MATERIAL?,OTHER ☐,1.0,0.8301,0.966,0.2,False,False,False
+87528380,What is the MATERIAL?,GAUGE,1.0,0.8301,0.966,0.2,True,True,True
+87528380,What is the ALUMINUM?,☑,1.0,0.8301,0.966,0.2,False,False,False
+87528380,What is the SIZE?,"171/4 x 231/2 """,1.0,0.8164,0.9633,0.2,True,True,True
+87528380,What is the GAUGE?,".025""",1.0,0.8359,0.9672,0.2,True,True,True
+87528380,What is the COLORS?,"Transparent gold, opaque black, white and orange",1.0,0.7793,0.9559,0.2,True,True,True
+87528380,What is the HOLES?,YES,1.0,0.793,0.9586,0.2,False,False,False
+87528380,What is the HOLES?,NO ☐,1.0,0.793,0.9586,0.2,True,True,True
+87528380,What is the YES?,☑,1.0,0.5845,0.9169,0.2,False,False,False
+87528380,What is the EDGES?,EMBOSSED,1.0,0.4553,0.8911,0.2,False,False,False
+87528380,What is the EMBOSSED?,☑,1.0,0.6953,0.9391,0.2,False,False,False
+87528380,What is the CORNERS?,SQUARE,1.0,0.7871,0.9574,0.2,False,False,False
+87528380,What is the SQUARE?,☑,1.0,0.7539,0.9508,0.2,False,False,False
+87528380,What is the CORNERS?,ROUND ☐,1.0,0.7871,0.9574,0.2,False,False,False
+87528380,What is the CORNERS?,ANGLE ☐,1.0,0.7871,0.9574,0.2,False,False,False
+87528380,What is the CORNERS?,CUT TO SHAPE ☐,1.0,0.7871,0.9574,0.2,True,True,True
+87528380,What is the EDGES?,HEMMED ☐,1.0,0.4553,0.8911,0.2,False,False,False
+87528380,What is the EDGES?,CURLED ☐,1.0,0.4553,0.8911,0.2,False,False,False
+87528380,What is the EDGES?,BEADED BORDER ☐,1.0,0.4553,0.8911,0.2,False,False,False
+87528380,What is the EDGES?,STAMP FRAME,1.0,0.4553,0.8911,0.2,True,True,True
+87528380,What is the EDGES?,RIGHT ANGLE BEND ☐,1.0,0.4553,0.8911,0.2,False,False,False
+87528380,What is the EDGES?,BACK FRAME ☐,1.0,0.4553,0.8911,0.2,True,True,True
+87528380,What is the PACKING?,PER CARTON,1.0,0.8457,0.9691,0.2,True,True,True
+87528380,What is the PACKING?,PER CRATE,1.0,0.8457,0.9691,0.2,True,True,True
+87528380,What is the PACKING?,PER BUNDLE,1.0,0.8457,0.9691,0.2,True,True,True
+87528380,What is the OTHER?,"Price is based on reproduction of customer supplied ""Pack"" box.",1.0,0.6455,0.9291,0.2,True,True,True
+87528380,What is the BASE COLOR?,Aluminum,1.0,0.6309,0.9262,0.2,False,False,False
+87528380,What is the SINGLE FACE?,☑,1.0,0.6406,0.9281,0.2,False,False,False
+87528380,What is the NUMBER OF?,4,1.0,0.708,0.9416,0.2,True,True,True
+87528380,What is the STAMP FRAME?,☑,1.0,0.7734,0.9547,0.2,False,False,False
+87528380,What is the Tooling?,"Form die, brass emboss die to achieve detail on eagle.",1.0,0.8555,0.9711,0.2,True,True,True
+87528380,What is the QUANTITIES?,500 Plaques,1.0,0.8281,0.9656,0.2,True,True,True
+87528380,What is the PRICE?,$ 9.18 each,1.0,0.7754,0.9551,0.2,True,True,True
+87528380,What is the BILLING?,BILL AS MANUFACTURE,1.0,0.7021,0.9404,0.2,False,False,False
+87528380,What is the BILLING?,☐ BILL AS SHIP FOR.,1.0,0.7021,0.9404,0.2,False,False,False
+87528380,What is the BILLING?,☐ 6 MOS.,1.0,0.7021,0.9404,0.2,True,True,True
+87528380,What is the BILLING?,☐ 12 MOS,1.0,0.7021,0.9404,0.2,True,True,True
+87528380,What is the WAREHOUSING?,SHIP IMMEDIATELY,1.0,0.7988,0.9598,0.2,False,False,False
+87528380,What is the WAREHOUSING?,☐ 6 MOS. WHSE.,1.0,0.7988,0.9598,0.2,True,True,True
+87528380,What is the WAREHOUSING?,☐ 12 MOS. WHSE,1.0,0.7988,0.9598,0.2,True,True,True
+87528380,What is the BILL AS MANUFACTURE?,☑,1.0,0.7754,0.9551,0.2,False,False,False
+87528380,What is the SHIP IMMEDIATELY?,☑,1.0,0.8887,0.9777,0.2,False,False,False
+87528380,What is the PER CARTON?,10,1.0,0.7832,0.9566,0.2,True,True,True
+87528380,What is the YOUR REPRESENTATIVE?,Mr. A. D. Steinberg,1.0,0.624,0.9248,0.2,True,True,True
+87528380,What is the BASE COLOR?,DOUBLE FACE ☐,1.0,0.6309,0.9262,0.2,True,True,True
+87528380,What is the One time tooling?,"@ $ 3,015.00",1.0,0.7773,0.9555,0.2,True,True,True
+87528380,What is the Steel tips?,"$ 1,045.00",1.0,0.9199,0.984,0.2,True,True,True
+87594142_87594144,What is the C City?,Baltimore,1.0,0.6367,0.9273,0.2,True,True,True
+87594142_87594144,What is the G STATEZIP?,21205,1.0,0.6396,0.9279,0.2,True,True,True
+87594142_87594144,What is the THRU?,12/31/94,1.0,0.6289,0.9258,0.2,False,True,True
+87594142_87594144,What is the THRU?,12/31/95,1.0,0.6289,0.9258,0.2,False,True,True
+87594142_87594144,What is the THRU?,12/31/96,1.0,0.6289,0.9258,0.2,True,True,True
+87594142_87594144,What is the A 1ST 12 MONTH PERIOD?,01/01/94,1.0,0.7432,0.9486,0.2,True,True,True
+87594142_87594144,What is the INCLUSIVE DATE?,01/01/94,1.0,0.4875,0.8975,0.2,False,False,False
+87594142_87594144,What is the INCLUSIVE DATE?,01/01/95,1.0,0.4875,0.8975,0.2,False,False,False
+87594142_87594144,What is the B 2ND 12 MONTH PERIOD IF REQUIRED?,01/01/95,1.0,0.7578,0.9516,0.2,True,True,True
+87594142_87594144,What is the INCLUSIVE DATE?,01/01/96,1.0,0.4875,0.8975,0.2,True,True,True
+87594142_87594144,What is the C 3RD 12 MONTH PERIOD IF REQUIRED?,01/01/96,1.0,0.8223,0.9645,0.2,True,True,True
+87594142_87594144,What is the E DATE?,5/26/93,1.0,0.6396,0.9279,0.2,True,True,True
+87594142_87594144,What is the 1 PRINCIPAL INVESTIGATOR NAME TITLE TELEPHONE  AND MAILING ADDRESS?,"Steven R. Kleeberger, Ph. D.",1.0,0.8984,0.9797,0.2,True,True,True
+87594142_87594144,What is the a TITLE?,Associate Professor,1.0,0.6973,0.9395,0.2,True,True,True
+87594142_87594144,What is the c TELEPHONE?,(410) 955-3515/955-0299,1.0,0.6982,0.9396,0.2,True,True,True
+87594142_87594144,What is the E INSTITUTION?,"Johns Hopkins University, School of Hyg. & Pub. Hlth.",1.0,0.7217,0.9443,0.2,True,True,True
+87594142_87594144,What is the D DEPARTMENT?,Environmental Health Sciences,1.0,0.7354,0.9471,0.2,True,True,True
+87594142_87594144,What is the F MAILING?,"615 North Wolfe Street, Baltimore, Maryland",1.0,0.6416,0.9283,0.2,True,True,True
+87594142_87594144,What is the A INSTITUTION?,Johns Hopkins University,1.0,0.7393,0.9479,0.2,True,True,True
+87594142_87594144,What is the a STREET?,615 North Wolfe Street,1.0,0.7578,0.9516,0.2,True,True,True
+87594142_87594144,What is the D STATEZIP?,Maryland 21205,1.0,0.5737,0.9147,0.2,True,True,True
+87594142_87594144,What is the TOTAL COST?,"210, 910",1.0,0.7119,0.9424,0.2,False,False,False
+87594142_87594144,What is the TOTAL COST?,"212, 481",1.0,0.7119,0.9424,0.2,False,False,False
+87594142_87594144,What is the TOTAL COST?,"220, 416",1.0,0.7119,0.9424,0.2,True,True,True
+87594142_87594144,What is the A NAME?,"Alan M. Goldberg, Ph. D.",1.0,0.6465,0.9293,0.2,False,True,True
+87594142_87594144,What is the B TITLE?,Assoc. Dean for Research,1.0,0.5461,0.9092,0.2,True,True,True
+87594142_87594144,What is the C TELEPHONE?,(410) 955-9253,1.0,0.6787,0.9357,0.2,True,True,True
+89856243,What is the PRODUCT?,Triumph,1.0,0.6318,0.9264,0.2,True,True,True
+89856243,What is the Date?,"October 17, 1979",1.0,0.9023,0.9805,0.2,True,True,True
+89856243,What is the Incidence?,-,1.0,0.71,0.942,0.2,False,False,False
+89856243,What is the Open?,4,1.0,0.7773,0.9555,0.2,True,True,True
+89856243,What is the Reports?,1,1.0,0.6309,0.9262,0.2,True,True,True
+89856243,What is the Topline?,2 wks from start of fid.,1.0,0.6621,0.9324,0.2,True,True,True
+89856243,What is the Final?,4 wks from start of fld,1.0,0.8613,0.9723,0.2,True,True,True
+89856243,What is the PROJECT TITLE?,Triumph Disaster Check Study,1.0,0.8457,0.9691,0.2,True,True,True
+89856243,What is the Key Criteria for Analysis?,-Triumph switchers asked why no longer smoking Triumph,1.0,0.7012,0.9402,0.2,False,False,False
+89856243,What is the Key Criteria for Analysis?,-Present smokers of Triumph asked reasons for switching to Triumph,1.0,0.7012,0.9402,0.2,False,False,False
+89856243,What is the Key Criteria for Analysis?,"-Mentions of ""harshness""",1.0,0.7012,0.9402,0.2,True,True,True
+89856243,What is the Research Limitations?,Due to sample size and experience we feel 25 respondents will presently be Trium,1.0,0.8301,0.966,0.2,False,False,False
+89856243,What is the Research Limitations?,If 75% of Triumph smokers mention harshness we could consider it a 50- 75% probl,1.0,0.8301,0.966,0.2,True,True,True
+89856243,What is the Research Limitations?,"If below 50% of Triumph smokers mention ""harshness"" we could consider it at a pr",1.0,0.8301,0.966,0.2,True,True,True
+89856243,What is the Research Firm?,The Data Group. Inc,1.0,0.7432,0.9486,0.2,True,True,True
+89856243,What is the Lenght Int?,10 minutes,1.0,0.752,0.9504,0.2,True,True,True
+89856243,What is the Cost Estimate   10 Contingency Final Report Inc?,$ 2.250,1.0,0.8164,0.9633,0.2,True,True,True
+91814768_91814769,What is the submitted to the voters on?,November,1.0,0.834,0.9668,0.2,False,False,False
+91814768_91814769,What is the submitted to the voters on?,"3,",1.0,0.834,0.9668,0.2,False,False,False
+91814768_91814769,What is the submitted to the voters on?,1992,1.0,0.834,0.9668,0.2,True,True,True
+91814768_91814769,What is the on the?,Massachusetts,0.0,0.71,0.142,0.2,False,False,True
+91814768_91814769,What is the Note?,"If this expenditure is made to influence a local ballot question, a copy of this",1.0,0.7246,0.9449,0.2,True,True,True
+91814768_91814769,What is the 19?,92,1.0,0.5593,0.9119,0.2,True,True,True
+91814768_91814769,What is the Address?,"P. O. B03 5979 Boston, MA 0212",1.0,0.7012,0.9402,0.2,False,True,True
+91814768_91814769,What is the Address?,"P. O. Box 5979. Boston, MA 02114",1.0,0.7012,0.9402,0.2,False,True,True
+91814768_91814769,What is the Date?,"March 30, 1993",1.0,0.6611,0.9322,0.2,False,True,True
+91814768_91814769,What is the Purpose?,Oppose Tax Increase,1.0,0.7178,0.9436,0.2,True,True,True
+91814768_91814769,What is the Purpose?,Oppose Tax increas,1.0,0.7178,0.9436,0.2,True,True,True
+91814768_91814769,What is the Final?,☑,1.0,0.6079,0.9216,0.2,False,False,False
+91814768_91814769,What is the CHECK ONE?,Final,1.0,0.7402,0.948,0.2,False,False,False
+91814768_91814769,What is the File with?,"Director, Office of Campaign & Political Finance One Ashburton Place, Boston, MA",1.0,0.6895,0.9379,0.2,True,True,True
+91814768_91814769,What is the CHECK ONE?,☐ 60th Day Prior to Election,1.0,0.7402,0.948,0.2,False,False,False
+91814768_91814769,What is the CHECK ONE?,☐ 5th Day of the Month,1.0,0.7402,0.948,0.2,True,True,True
+91814768_91814769,What is the CHECK ONE?,☐ 20th Day of the Month,1.0,0.7402,0.948,0.2,True,True,True
+91814768_91814769,What is the 1 Name of Treasurer?,M. Alfred Peterson; Assistant Treasurer Peter J. Marzullo,1.0,0.7266,0.9453,0.2,True,True,True
+91814768_91814769,What is the 2 Name of Corporation?,Lorillard Tobacco Company,1.0,0.9062,0.9813,0.2,True,True,True
+91814768_91814769,What is the 3 Address of Corporation?,One Park Avenue New York. NY 10016 -5895,1.0,0.8906,0.9781,0.2,True,True,True
+91814768_91814769,What is the 4 Question No?,1 relating to Tobacco Excise Tax Increase,1.0,0.7598,0.952,0.2,True,True,True
+91814768_91814769,What is the Reporting Period Beginning?,"October 16,",1.0,0.7891,0.9578,0.2,True,True,True
+91814768_91814769,What is the and Ending?,November 5. 1992,1.0,0.5493,0.9099,0.2,True,True,True
+91814768_91814769,What is the Date Paid?,10/ 26/ 92,1.0,0.7949,0.959,0.2,True,True,True
+91814768_91814769,What is the Date Paid?,10/ 30/ 92,1.0,0.7949,0.959,0.2,True,True,True
+91814768_91814769,What is the To Whom Paid Alphabetical Listing Mandatory?,Committee Against Unfair Taxes,1.0,0.7949,0.959,0.2,True,True,True
+91814768_91814769,What is the To Whom Paid Alphabetical Listing Mandatory?,Committee Against Unfair Taxes,1.0,0.7949,0.959,0.2,True,True,True
+91814768_91814769,What is the Amount or Value?,"28, 482. 00",1.0,0.7266,0.9453,0.2,False,False,False
+91814768_91814769,What is the Amount or Value?,"19, 503 00",1.0,0.7266,0.9453,0.2,True,True,True
+91814768_91814769,What is the Total Expenditures or Disbursements on This Report?,"48, 585 00",1.0,0.8125,0.9625,0.2,True,True,True
+91814768_91814769,What is the Total Expenditures for Disbursements Previously Reported?,508. 789 00,1.0,0.8105,0.9621,0.2,True,True,True
+91814768_91814769,What is the Total Expenditures or Disbursements to Date?,556 874. 00,1.0,0.7695,0.9539,0.2,True,True,True
+92380595,What is the DATE?,12- 13- 89,1.0,0.8691,0.9738,0.2,True,True,True
+92380595,What is the TO?,"LORILLARD, INC. ONE PARK AVENUE 18TH FL NEW YORK, N. Y. 10016",1.0,0.916,0.9832,0.2,True,True,True
+92380595,What is the ATTN?,"MR. ARTHUR STEVENS, ESQ A. J. STEVENS",1.0,0.7139,0.9428,0.2,True,True,True
+92380595,What is the RE?,"LORILLARD, INC.",1.0,0.8027,0.9605,0.2,True,True,True
+92380595,What is the OR STATUTORY?,x,1.0,0.7676,0.9535,0.2,True,True,True
+92380595,What is the MOTOR CARRIER?,x,1.0,0.8164,0.9633,0.2,True,True,True
+92380595,What is the Account?,033052,1.0,0.7578,0.9516,0.2,True,True,True
+92380595,What is the Personal Service?,x,1.0,0.7412,0.9482,0.2,True,True,True
+92380595,What is the Other?,X,1.0,0.7578,0.9516,0.2,False,True,True
+92380595,What is the Other?,CITATION AND FIRST ORIGINAL PETITION,1.0,0.7578,0.9516,0.2,True,True,True
+92380595,What is the vs?,"R. J. REYNOLDS TOBACCO COMPANY, ET AL",1.0,0.7793,0.9559,0.2,True,True,True
+92380595,What is the DATE?,Monday next 20 days from date of service,1.0,0.8691,0.9738,0.2,False,True,True
+92380595,What is the Case No?,"475,592",1.0,0.8594,0.9719,0.2,True,True,True
+92380595,What is the Phone?,512/478- 4873,1.0,0.7217,0.9443,0.2,True,True,True
+92380595,What is the PAPERS TRANSMITTED TO CLIENT?,Other,1.0,0.8125,0.9625,0.2,False,False,False
+92380595,What is the Fed X?,X,1.0,0.5374,0.9075,0.2,True,True,True
+92380595,What is the We enclose the following documents which were served upon?,UNITED STATES CORPORATION COMPANY IN TEXAS,1.0,0.7812,0.9563,0.2,True,True,True
+92380595,What is the as registered agent for the above captioned corporation on?,12- 13- 89,1.0,0.8672,0.9734,0.2,True,True,True
+92380595,What is the TITLE OF ACTION?,WEBSTER CRECC,1.0,0.8477,0.9695,0.2,True,True,True
+92380595,What is the COURT OR JURISDICTION?,345th Judicial District Court Travis County. Tx,1.0,0.8672,0.9734,0.2,True,True,True
+92380595,What is the ATTORNEYS FOR CLAIMANT?,"Mary Ellen Felps 1000 West Ave. Austin, Tx. 78701",1.0,0.8086,0.9617,0.2,True,True,True
+92380595,What is the PAPERS TRANSMITTED TO CLIENT?,Fed X,1.0,0.8125,0.9625,0.2,False,True,True
+92380595,What is the PAPERS TRANSMITTED TO CLIENT?,Reg Mail,1.0,0.8125,0.9625,0.2,True,True,True
+92380595,What is the FORM PREPARED BY?,PAT HIGGINS,1.0,0.8633,0.9727,0.2,True,True,True
+92380595,What is the Date Received?,12/ 14/ 89,1.0,0.877,0.9754,0.2,True,True,True
+93106788,What is the TO?,"ESSENCE 1500 BROADWAY NEW YORK, NY 10036",1.0,0.8594,0.9719,0.2,True,True,True
+93106788,What is the ATTN?,JOYCE WINSTON,1.0,0.7246,0.9449,0.2,True,True,True
+93106788,What is the DATE?,"MARCH 17, 1995",1.0,0.9336,0.9867,0.2,True,True,True
+93106788,What is the ADVERTISER?,LORILLARD,1.0,0.8301,0.966,0.2,True,True,True
+93106788,What is the PRODUCT?,NEWPORT,1.0,0.8145,0.9629,0.2,True,True,True
+93106788,What is the AD?,NPT- 533- 7,1.0,0.8066,0.9613,0.2,True,True,True
+93106788,What is the CAPTION?,FOUNTAIN COUPLE,1.0,0.6768,0.9354,0.2,True,True,True
+93106788,What is the SPACE?,P5CE,1.0,0.7832,0.9566,0.2,True,True,True
+93106788,What is the DATE?,JUNE 1995,1.0,0.9336,0.9867,0.2,True,True,True
+93106788,What is the PO?,#77219,1.0,0.8027,0.9605,0.2,True,True,True

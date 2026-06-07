@@ -1,0 +1,56 @@
+{
+  "model": "colpali_v1.3",
+  "split": "test",
+  "num_pages": 50,
+  "num_queries": 1044,
+  "cache_build_sec": 155.25,
+  "page_embedding": {
+    "n": 50,
+    "mean_ms": 2597.33,
+    "median_ms": 2597.95,
+    "std_ms": 15.22,
+    "min_ms": 2565.81,
+    "max_ms": 2628.5,
+    "p95_ms": 2619.98,
+    "p99_ms": 2628.5,
+    "throughput_pages_per_sec": 0.39
+  },
+  "query_embedding": {
+    "n": 1044,
+    "mean_ms": 216.66,
+    "median_ms": 214.4,
+    "std_ms": 11.27,
+    "min_ms": 207.81,
+    "max_ms": 448.2,
+    "p95_ms": 226.35,
+    "p99_ms": 230.95,
+    "throughput_queries_per_sec": 4.62
+  },
+  "retrieval_cached": {
+    "n": 1044,
+    "mean_ms": 225.37,
+    "median_ms": 222.74,
+    "std_ms": 9.51,
+    "min_ms": 216.25,
+    "max_ms": 469.64,
+    "p95_ms": 236.89,
+    "p99_ms": 241.07,
+    "rps": 4.44,
+    "num_pages_in_index": 50
+  },
+  "end_to_end": {
+    "n": 1044,
+    "mean_ms": 244.44,
+    "median_ms": 240.75,
+    "std_ms": 13.72,
+    "min_ms": 228.9,
+    "max_ms": 497.53,
+    "p95_ms": 260.37,
+    "p99_ms": 271.22,
+    "rps": 4.09,
+    "retrieval_mean_ms": 230.41,
+    "graph_traversal_mean_ms": 14.02,
+    "retrieval_pct": 94.3,
+    "graph_pct": 5.7
+  }
+}

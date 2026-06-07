@@ -14,7 +14,7 @@ from graph_interface import get_kv_pairs, make_edge, make_node, validate_graph
 # Defaults to the in-repo relative path, which works both locally and on
 # Colab (after `%cd` into the project root). Override with the FUNSD_ROOT
 # environment variable if your dataset lives elsewhere, e.g.
-#   export FUNSD_ROOT=/content/drive/MyDrive/icdar2026/data/funsd/dataset
+#   export FUNSD_ROOT=/path/to/funsd/dataset
 
 _FUNSD_ROOT = os.environ.get("FUNSD_ROOT", "data/funsd/dataset")
 FUNSD_TRAIN_DIR = os.path.join(_FUNSD_ROOT, "training_data")

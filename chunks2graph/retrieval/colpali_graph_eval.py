@@ -10,7 +10,8 @@ from typing import List
 import torch
 from tqdm import tqdm
 
-from chunks2graph.retrieval.colpali_retrieval import maxsim_score, model, processor, retrieve_pages
+from chunks2graph.retrieval.colpali_retrieval import model, processor, retrieve_pages
+from chunks2graph.retrieval.colpali_pure_visual_eval import maxsim_score
 from chunks2graph.eval.evaluation import OUTPUT_DIR, generate_queries_from_kv, is_hit
 from chunks2graph.graph.funsd_graph_builder import (
     get_all_doc_ids,

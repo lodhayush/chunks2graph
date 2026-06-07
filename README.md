@@ -1,0 +1,224 @@
+# From Chunks to Graphs: Training-Free Multimodal Late Interaction for Document Understanding
+
+[![Paper](https://img.shields.io/badge/Paper-ICDAR%202026-b31b1b.svg)](#citation)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+
+Official code for the paper **"From Chunks to Graphs: Training-Free Multimodal Late Interaction for Document Understanding"**, accepted at **ICDAR 2026**.
+
+> Ayush Lodh¹, Souparni Mazumder², Sanket Biswas², Josep Lladós², Nisha Singh Chauhan¹
+> ¹ National Institute of Technology Delhi, India · ² Computer Vision Center, Universitat Autònoma de Barcelona, Spain
+
+---
+
+## TL;DR
+
+Multimodal late-interaction retrievers (ColPali, ColQwen) find the right *page* but not the right *field*. A page contains many visually similar candidates (dates, totals, reference numbers), so the generator is still forced to hunt through a noisy context.
+
+We **shift retrieval from flat chunks to structure-aware subgraphs**. Using Doc2Graph-style key–value graphs, we build multi-vector embeddings for document subgraphs and run **late interaction** between query embeddings and graph-aligned units, optionally **fused with visual patch embeddings**. This localizes evidence at the field level, is **completely training-free**, and consistently beats flat retrieval — lifting evidence Recall@1 from **0.04 (flat)** to **0.53** on FUNSD.
+
+---
+
+## Method overview
+
+```
+                    ┌────────────────────────────────────────────┐
+   Document image   │  ColPali / ColQwen   →  visual patch embeds │
+        +           │  Doc2Graph (FUNSD)   →  K–V node text embeds │
+   Query  "What is  └───────────────┬────────────────────────────┘
+   the invoice no?"                 │  α·visual ⊕ (1−α)·text
+                                    ▼
+                       Late interaction (MaxSim) over
+                       graph-aligned subgraph units
+                                    ▼
+                       Field-level evidence (the answer node)
+```
+
+- **Graph contract** — every document becomes `{nodes, edges}`; `kv_link` edges connect a *question/header* node to its *answer* node.
+- **Retrieval** — queries are scored against graph units via MaxSim late interaction; the `α` knob blends visual vs. text similarity.
+- **Training-free** — no fine-tuning; off-the-shelf vidore checkpoints are used as-is.
+
+---
+
+## Repository structure
+
+```
+.
+├── run_all.py                   # End-to-end reproduction driver (the entry point)
+│
+├── graph_interface.py           # Graph data contract (nodes/edges, kv-pair helpers)
+├── funsd_graph_builder.py       # Build GT key–value graphs from FUNSD annotations
+├── context_formatter.py         # Format retrieved nodes into a generator context
+│
+├── evaluation.py                # Graph-GT evidence Recall@K (upper bound)
+├── baseline.py                  # Flat OCR/chunk retrieval vs. Graph
+├── colpali_retrieval.py         # Unified model loader (ACTIVE_MODEL env var)
+├── colpali_graph_eval.py        # ColPali page retrieval + graph rerank
+├── colpali_graph_eval_cached.py # Text+graph late interaction (+ alpha sweep)  ★
+├── visual_graph_retrieval.py    # Visual patches ⊕ graph nodes (main method)   ★
+├── colpali_pure_visual_eval.py  # Pure visual-only retrieval baseline
+│
+├── compute_metrics.py           # ANLS, NDCG@5, MRR from saved CSVs
+├── inference_metrics.py         # Latency / throughput benchmarking
+├── results_table.py             # Aggregate everything into the paper table
+├── download_models.py           # Pre-download all vidore checkpoints
+│
+├── figure_builder.py            # Qualitative retrieval figures
+├── attention_visualizer.py      # ColPali-style attention overlays
+├── graph_visualizer.py          # Graph-structure-over-page panels
+├── visual_graph_visualizer.py   # Merged visual-attention + graph panels
+│
+├── scripts/download_funsd.py    # Fetch the FUNSD dataset (not bundled)
+└── outputs/results*, tables*    # Saved numeric results (the paper's numbers)
+```
+
+★ = the two scripts behind the headline results.
+
+---
+
+## Installation
+
+```bash
+git clone <your-repo-url>
+cd icdar2026
+
+python -m venv .venv && source .venv/bin/activate   # optional
+pip install -r requirements.txt
+```
+
+A CUDA GPU is required for the ColPali/ColQwen experiments. The graph-only scripts (`evaluation.py`, `baseline.py`) run on CPU. All paths default to the repo-relative layout, so every script runs from the repo root without edits.
+
+---
+
+## Quick start — reproduce everything
+
+```bash
+python run_all.py --setup          # download FUNSD + weights, then run the full pipeline
+```
+
+Or step through it manually (see below for finer control). `run_all.py` orchestrates the exact sequence of `.py` steps; useful flags:
+
+| Flag | Effect |
+|------|--------|
+| `--setup` | Download the FUNSD dataset and model weights before running. |
+| `--models colpali_v1.3` | Run a subset of models (comma-separated). Default: all four. |
+| `--sweep` | Run the full `α` sweep instead of the single `α=0.5` evaluation. |
+| `--aggregate-only` | Skip experiments; just rebuild the metric/results tables. |
+
+---
+
+## Manual / step-by-step
+
+### 1. Get the data
+
+FUNSD is third-party data and is **not** committed to this repo. Download it once:
+
+```bash
+python scripts/download_funsd.py
+# → data/funsd/dataset/{training_data,testing_data}/{annotations,images}
+```
+
+Point at a dataset stored elsewhere with `FUNSD_ROOT`:
+
+```bash
+export FUNSD_ROOT=/path/to/funsd/dataset
+```
+
+### 2. Get the models
+
+```bash
+python download_models.py    # caches the 4 vidore checkpoints below
+```
+
+| Key (`ACTIVE_MODEL`) | Hugging Face ID          | Backbone        |
+|----------------------|--------------------------|-----------------|
+| `colpali_v1.2`       | `vidore/colpali-v1.2`    | PaliGemma-3B    |
+| `colpali_v1.3`       | `vidore/colpali-v1.3`    | PaliGemma-3B    |
+| `colqwen2`           | `vidore/colqwen2-v1.0`   | Qwen2-VL-2B     |
+| `colqwen2.5`         | `vidore/colqwen2.5-v0.2` | Qwen2.5-VL-3B   |
+
+> Set `HF_TOKEN` to avoid Hugging Face rate limits: `export HF_TOKEN=hf_xxx`.
+
+### 3. Select a model
+
+Every retrieval script reads the active checkpoint from the `ACTIVE_MODEL`
+environment variable (default `colqwen2.5`):
+
+```bash
+ACTIVE_MODEL=colpali_v1.3 python visual_graph_retrieval.py eval
+```
+
+### 4. Run the experiments
+
+```bash
+# Upper bound & baselines (CPU-only, fast)
+python evaluation.py                       # Graph-GT evidence Recall@K
+python baseline.py                         # Flat (OCR/chunk) vs. Graph
+
+# Main method (GPU) — repeat with each ACTIVE_MODEL
+ACTIVE_MODEL=colpali_v1.3 python colpali_graph_eval_cached.py sweep
+ACTIVE_MODEL=colpali_v1.3 python visual_graph_retrieval.py eval
+ACTIVE_MODEL=colpali_v1.3 python visual_graph_retrieval.py sweep
+
+# Aggregate metrics & final table
+python compute_metrics.py                  # ANLS / NDCG@5 / MRR
+python results_table.py                    # the unified paper table
+python inference_metrics.py                # latency / throughput
+```
+
+Results are written to `outputs/results/` (per-query CSVs + summary JSONs). The committed files under `outputs/results*` and `outputs/tables*` are the exact numbers used in the paper.
+
+### 5. Qualitative figures (optional)
+
+```bash
+python visual_graph_visualizer.py          # merged attention + graph panels
+python graph_visualizer.py                 # graph structure over the page
+python attention_visualizer.py generate    # attention-map overlays
+python figure_builder.py                   # retrieval comparison figures
+```
+
+---
+
+## Results
+
+Evidence **Recall@K** on the FUNSD **test** split (48 valid docs, 1103 queries):
+
+| Method                                    |   R@1  |   R@3  |   R@5  |
+|-------------------------------------------|:------:|:------:|:------:|
+| Flat (OCR / chunk baseline)               | 0.0399 | 0.0716 | 0.0771 |
+| ColPali v1.2 + Graph (text)               | 0.3155 | 0.4325 | 0.5231 |
+| ColPali v1.3 + Graph (text)               | 0.3345 | 0.4569 | 0.5367 |
+| ColQwen2 + Graph (text)                   | 0.3672 | 0.5213 | 0.5721 |
+| ColQwen2.5 + Graph (text)                 | 0.3844 | 0.4905 | 0.5349 |
+| ColPali v1.2 + **Visual+Graph** (α=0.5)   | 0.5322 | 0.5848 | 0.5984 |
+| **ColPali v1.3 + Visual+Graph** (α=0.5)   | **0.5313** | **0.5884** | **0.6038** |
+| ColQwen2 + Visual+Graph (α=0.5)           | 0.5131 | 0.5739 | 0.5956 |
+| ColQwen2.5 + Visual+Graph (α=0.5)         | 0.5249 | 0.5820 | 0.6002 |
+| _Graph GT (structure upper bound)_        | _0.5367_ | _0.5857_ | _0.5929_ |
+
+Flat chunk retrieval almost never localizes the right field (R@1 ≈ 0.04). Adding graph structure lifts R@1 by **+0.50**, and the visual ⊕ graph fusion **matches or exceeds the ground-truth graph upper bound** at higher K — all without any training. Additional metrics (ANLS, NDCG@5, MRR) are produced by `compute_metrics.py` and stored in `outputs/tables/metrics_complete.json`.
+
+---
+
+## Citation
+
+```bibtex
+@inproceedings{lodh2026chunks,
+  title     = {From Chunks to Graphs: Training-Free Multimodal Late Interaction
+               for Document Understanding},
+  author    = {Lodh, Ayush and Mazumder, Souparni and Biswas, Sanket
+               and Llad{\'o}s, Josep and Chauhan, Nisha Singh},
+  booktitle = {International Conference on Document Analysis and Recognition (ICDAR)},
+  year      = {2026},
+  publisher = {Springer},
+  note      = {To appear}
+}
+```
+
+## Acknowledgements
+
+This work builds on the [ColPali / ColQwen](https://github.com/illuin-tech/colpali) late-interaction retrievers (`colpali-engine`) and the [FUNSD](https://guillaumejaume.github.io/FUNSD/) form-understanding dataset. We thank their authors for releasing these resources.
+
+## License
+
+Code released under the [MIT License](LICENSE). FUNSD and the model checkpoints retain their respective original licenses.

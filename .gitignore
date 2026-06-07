@@ -1,0 +1,59 @@
+# ─────────────────────────────────────────────
+# Third-party dataset — fetch with scripts/download_funsd.py
+# ─────────────────────────────────────────────
+data/
+
+# ─────────────────────────────────────────────
+# Paper sources / PDF — not part of the code release
+# ─────────────────────────────────────────────
+docs/
+
+# ─────────────────────────────────────────────
+# Colab notebook — the pipeline is reproducible from the .py scripts
+# (run_all.py and the per-step scripts). The notebook is kept locally only.
+# ─────────────────────────────────────────────
+icdar.ipynb
+
+# ─────────────────────────────────────────────
+# Heavy generated visual outputs (regenerate with the visualizer scripts).
+# The small numeric results in outputs/results, outputs/results_gt,
+# outputs/tables and outputs/tables_gt ARE tracked.
+# ─────────────────────────────────────────────
+outputs/figures/
+outputs/attention_maps/
+outputs/graph_visualizations/
+outputs/visual_graph_viz/
+outputs/retrieved_pages/
+
+# Embedding / model caches
+cache/
+*.npy
+
+# ─────────────────────────────────────────────
+# Python
+# ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Hugging Face / model weights (downloaded to the local cache)
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

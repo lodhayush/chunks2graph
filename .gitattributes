@@ -1,0 +1,17 @@
+# Normalize line endings: store text as LF in the repo, check out native.
+* text=auto eol=lf
+
+# Notebooks and data files are text but keep LF.
+*.ipynb text eol=lf
+*.json  text eol=lf
+*.csv   text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+
+# Binary assets — never touch.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.pdf  binary
+*.npy  binary
+*.safetensors binary

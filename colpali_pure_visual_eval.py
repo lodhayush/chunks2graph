@@ -36,7 +36,7 @@ from graph_interface import get_kv_pairs, validate_graph
 # CONFIG
 # ──────────────────────────────────────────────────
 
-ACTIVE_MODEL = "colpali_v1.2"  # colpali_v1.2 | colgemma | colqwen2 | colqwen2.5
+ACTIVE_MODEL = os.environ.get("ACTIVE_MODEL", "colpali_v1.2")  # colpali_v1.2 | colgemma | colqwen2 | colqwen2.5
 
 MODEL_REGISTRY = {
     "colpali_v1.2": {

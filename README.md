@@ -137,7 +137,7 @@ python download_models.py    # caches the 4 vidore checkpoints below
 | `colqwen2`           | `vidore/colqwen2-v1.0`   | Qwen2-VL-2B     |
 | `colqwen2.5`         | `vidore/colqwen2.5-v0.2` | Qwen2.5-VL-3B   |
 
-> Set `HF_TOKEN` to avoid Hugging Face rate limits: `export HF_TOKEN=hf_xxx`.
+> The Hugging Face libraries automatically pick up an `HF_TOKEN` environment variable if one is set, which raises download rate limits: `export HF_TOKEN=hf_xxx`.
 
 ### 3. Select a model
 

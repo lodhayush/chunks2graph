@@ -79,7 +79,7 @@ We **shift retrieval from flat chunks to structure-aware subgraphs**. Using Doc2
 ## Installation
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/lodhayush/chunks2graph.git
 cd icdar2026
 
 python -m venv .venv && source .venv/bin/activate   # optional

@@ -13,7 +13,7 @@ from typing import List
 import torch
 from PIL import Image
 
-from funsd_graph_builder import get_all_doc_ids, get_image_path
+from chunks2graph.graph.funsd_graph_builder import get_all_doc_ids, get_image_path
 
 # ─────────────────────────────────────────────
 # PICK YOUR MODEL HERE

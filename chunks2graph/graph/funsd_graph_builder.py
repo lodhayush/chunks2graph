@@ -6,7 +6,7 @@ import os
 import re
 from typing import Dict, List, Optional, Tuple
 
-from graph_interface import get_kv_pairs, make_edge, make_node, validate_graph
+from chunks2graph.graph.graph_interface import get_kv_pairs, make_edge, make_node, validate_graph
 
 # ─────────────────────────────────────────────
 # CONFIG — FUNSD dataset location
@@ -130,7 +130,7 @@ def load_graph_funsd(
     Loads the real FUNSD GT graph for a document.
 
     Usage:
-        from funsd_graph_builder import load_graph_funsd as load_graph
+        from chunks2graph.graph.funsd_graph_builder import load_graph_funsd as load_graph
     """
     ann_path = get_annotation_path(doc_id, split)
     if not os.path.exists(ann_path):

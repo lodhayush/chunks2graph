@@ -36,16 +36,16 @@ from mpl_toolkits.axes_grid1 import make_axes_locatable
 from mpl_toolkits.axes_grid1.inset_locator import inset_axes
 from PIL import Image
 
-from colpali_retrieval import ACTIVE_MODEL, model, processor
-from evaluation import generate_queries_from_kv, is_hit
-from funsd_graph_builder import (
+from chunks2graph.retrieval.colpali_retrieval import ACTIVE_MODEL, model, processor
+from chunks2graph.eval.evaluation import generate_queries_from_kv, is_hit
+from chunks2graph.graph.funsd_graph_builder import (
     get_all_doc_ids,
     get_annotation_path,
     get_image_path,
     load_graph_funsd,
     tokenize,
 )
-from graph_interface import get_kv_pairs, validate_graph
+from chunks2graph.graph.graph_interface import get_kv_pairs, validate_graph
 
 OUTPUT_DIR = "outputs/visual_graph_viz"
 SPLIT = "test"
@@ -798,7 +798,7 @@ def select_examples(split: str = SPLIT, n: int = N_EXAMPLES) -> List[Dict]:
     Prioritises examples where Q and A nodes are spatially separated
     (makes the traversal arrow visible and meaningful).
     """
-    from funsd_graph_builder import select_nodes as graph_select
+    from chunks2graph.graph.funsd_graph_builder import select_nodes as graph_select
 
     all_doc_ids = get_all_doc_ids(split)
     candidates = []

@@ -34,8 +34,8 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch
 from PIL import Image
 
-from evaluation import generate_queries_from_kv, is_hit
-from funsd_graph_builder import (
+from chunks2graph.eval.evaluation import generate_queries_from_kv, is_hit
+from chunks2graph.graph.funsd_graph_builder import (
     get_all_doc_ids,
     get_annotation_path,
     get_image_path,
@@ -43,7 +43,7 @@ from funsd_graph_builder import (
     select_nodes,
     tokenize,
 )
-from graph_interface import get_kv_pairs, validate_graph
+from chunks2graph.graph.graph_interface import get_kv_pairs, validate_graph
 
 OUTPUT_DIR = "outputs/graph_visualizations"
 EVAL_SPLIT = "test"
@@ -781,11 +781,11 @@ def select_graph_examples(split: str = EVAL_SPLIT, n: int = N_EXAMPLES) -> List[
       2. Flat retrieval would FAIL (question text ≠ answer text)
       3. Diverse query types (date, name, group, etc.)
     """
-    from funsd_graph_builder import select_nodes as graph_select
+    from chunks2graph.graph.funsd_graph_builder import select_nodes as graph_select
 
     # Import flat selection
     try:
-        from baseline import select_nodes_flat
+        from chunks2graph.eval.baseline import select_nodes_flat
     except ImportError:
         select_nodes_flat = None
 

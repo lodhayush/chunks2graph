@@ -7,19 +7,19 @@ from typing import Dict, List, Tuple
 
 from tqdm import tqdm
 
-from evaluation import (
+from chunks2graph.eval.evaluation import (
     OUTPUT_DIR,
     evaluate_dataset,
     generate_queries_from_kv,
     is_hit,
     print_results_table,
 )
-from funsd_graph_builder import (
+from chunks2graph.graph.funsd_graph_builder import (
     get_all_doc_ids,
     load_graph_funsd,
     tokenize,
 )
-from graph_interface import get_kv_pairs, validate_graph
+from chunks2graph.graph.graph_interface import get_kv_pairs, validate_graph
 
 
 EVAL_SPLIT = 'test'
@@ -279,8 +279,8 @@ if __name__ == "__main__":
     print(f"\n{'Query':<35} {'Target':<20} {'Graph@1':>8} {'Flat@1':>8}")
     print("-" * 75)
 
-    from evaluation import evaluate_document
-    from funsd_graph_builder import select_nodes
+    from chunks2graph.eval.evaluation import evaluate_document
+    from chunks2graph.graph.funsd_graph_builder import select_nodes
 
     for query, target in queries[:8]:
         g_nodes = select_nodes(query, graph, top_k=1)

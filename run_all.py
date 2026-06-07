@@ -86,23 +86,23 @@ def main():
     if not args.aggregate_only:
         if args.setup:
             run([PY, "scripts/download_funsd.py"], label="Download FUNSD dataset")
-            run([PY, "download_models.py"], label="Download model weights")
+            run([PY, "scripts/download_models.py"], label="Download model weights")
 
         # ── Graph-only baselines (CPU, run once) ──────────────────────────
-        run([PY, "evaluation.py"], label="Graph-GT evidence recall (upper bound)")
-        run([PY, "baseline.py"], label="Flat (OCR/chunk) vs. Graph baseline")
+        run([PY, "-m", "chunks2graph.eval.evaluation"], label="Graph-GT evidence recall (upper bound)")
+        run([PY, "-m", "chunks2graph.eval.baseline"], label="Flat (OCR/chunk) vs. Graph baseline")
 
         # ── Retrieval experiments (GPU, once per model) ───────────────────
         for model_key in models:
             env = model_env(model_key)
-            run([PY, "colpali_graph_eval_cached.py", mode], env=env,
+            run([PY, "-m", "chunks2graph.retrieval.colpali_graph_eval_cached", mode], env=env,
                 label=f"[{model_key}] text+graph late interaction ({mode})")
-            run([PY, "visual_graph_retrieval.py", mode], env=env,
+            run([PY, "-m", "chunks2graph.retrieval.visual_graph_retrieval", mode], env=env,
                 label=f"[{model_key}] visual+graph retrieval ({mode})")
 
     # ── Aggregate metrics & final tables ─────────────────────────────────
-    run([PY, "compute_metrics.py"], label="ANLS / NDCG@5 / MRR")
-    run([PY, "results_table.py"], label="Unified results table")
+    run([PY, "-m", "chunks2graph.metrics.compute_metrics"], label="ANLS / NDCG@5 / MRR")
+    run([PY, "-m", "chunks2graph.metrics.results_table"], label="Unified results table")
 
     print("\n" + "=" * 70)
     print("All steps completed. Results in outputs/results/ and outputs/tables/.")

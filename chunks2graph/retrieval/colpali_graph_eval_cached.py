@@ -11,15 +11,15 @@ import torch
 from PIL import Image
 from tqdm import tqdm
 
-from colpali_retrieval import ACTIVE_MODEL, model, processor
-from evaluation import OUTPUT_DIR, generate_queries_from_kv, is_hit
-from funsd_graph_builder import (
+from chunks2graph.retrieval.colpali_retrieval import ACTIVE_MODEL, model, processor
+from chunks2graph.eval.evaluation import OUTPUT_DIR, generate_queries_from_kv, is_hit
+from chunks2graph.graph.funsd_graph_builder import (
     get_all_doc_ids,
     get_image_path,
     load_graph_funsd,
     select_nodes,
 )
-from graph_interface import get_kv_pairs, validate_graph
+from chunks2graph.graph.graph_interface import get_kv_pairs, validate_graph
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
@@ -159,7 +159,7 @@ def evaluate_query_e2e(
       3. Fuse both scores and re-rank
       4. Select nodes from re-ranked top-k pages and check hit
     """
-    from funsd_graph_builder import tokenize
+    from chunks2graph.graph.funsd_graph_builder import tokenize
 
     # Step 1: Visual scores (normalised) for all docs
     _, visual_norm = retrieve_from_cache(query, cache, top_k=top_k_pages)

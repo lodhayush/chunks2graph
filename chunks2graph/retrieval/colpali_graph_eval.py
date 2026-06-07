@@ -10,15 +10,15 @@ from typing import List
 import torch
 from tqdm import tqdm
 
-from colpali_retrieval import maxsim_score, model, processor, retrieve_pages
-from evaluation import OUTPUT_DIR, generate_queries_from_kv, is_hit
-from funsd_graph_builder import (
+from chunks2graph.retrieval.colpali_retrieval import maxsim_score, model, processor, retrieve_pages
+from chunks2graph.eval.evaluation import OUTPUT_DIR, generate_queries_from_kv, is_hit
+from chunks2graph.graph.funsd_graph_builder import (
     get_all_doc_ids,
     get_image_path,
     load_graph_funsd,
     select_nodes,
 )
-from graph_interface import get_kv_pairs, validate_graph
+from chunks2graph.graph.graph_interface import get_kv_pairs, validate_graph
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
@@ -83,7 +83,7 @@ def evaluate_query_e2e(
         "how",
     }
 
-    from funsd_graph_builder import tokenize
+    from chunks2graph.graph.funsd_graph_builder import tokenize
 
     q_words = tokenize(query) - STOPWORDS
 
@@ -157,7 +157,7 @@ def evaluate_colpali_graph(split: str = EVAL_SPLIT, alpha: float = 0.5) -> dict:
     """
     import torch
 
-    from colpali_retrieval import model, processor
+    from chunks2graph.retrieval.colpali_retrieval import model, processor
 
     all_doc_ids = get_all_doc_ids(split)
     all_results = []
@@ -248,7 +248,7 @@ def evaluate_colpali_graph(split: str = EVAL_SPLIT, alpha: float = 0.5) -> dict:
         "results": recall,
     }
 
-    from colpali_retrieval import ACTIVE_MODEL
+    from chunks2graph.retrieval.colpali_retrieval import ACTIVE_MODEL
 
     json_path = os.path.join(
         OUTPUT_DIR,

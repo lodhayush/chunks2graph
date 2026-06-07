@@ -44,35 +44,41 @@ We **shift retrieval from flat chunks to structure-aware subgraphs**. Using Doc2
 
 ```
 .
-├── run_all.py                   # End-to-end reproduction driver (the entry point)
+├── run_all.py                       # End-to-end reproduction driver (the entry point)
+├── pyproject.toml                   # Installable package + dependencies
 │
-├── graph_interface.py           # Graph data contract (nodes/edges, kv-pair helpers)
-├── funsd_graph_builder.py       # Build GT key–value graphs from FUNSD annotations
-├── context_formatter.py         # Format retrieved nodes into a generator context
+├── chunks2graph/                    # The Python package
+│   ├── graph/                       # Document graph data model
+│   │   ├── graph_interface.py       #   Graph contract (nodes/edges, kv-pair helpers)
+│   │   ├── funsd_graph_builder.py   #   Build GT key–value graphs from FUNSD
+│   │   └── context_formatter.py     #   Format retrieved nodes into generator context
+│   ├── retrieval/                   # Models + retrieval
+│   │   ├── colpali_retrieval.py     #   Unified model loader (ACTIVE_MODEL env var)
+│   │   ├── colpali_graph_eval.py    #   ColPali page retrieval + graph rerank
+│   │   ├── colpali_graph_eval_cached.py  # Text+graph late interaction (+ sweep)  ★
+│   │   ├── visual_graph_retrieval.py     # Visual patches ⊕ graph nodes (main)    ★
+│   │   └── colpali_pure_visual_eval.py   # Pure visual-only baseline
+│   ├── eval/                        # Baselines & upper bound
+│   │   ├── evaluation.py            #   Graph-GT evidence Recall@K (upper bound)
+│   │   └── baseline.py              #   Flat OCR/chunk retrieval vs. Graph
+│   ├── metrics/                     # Scoring & aggregation
+│   │   ├── compute_metrics.py       #   ANLS, NDCG@5, MRR from saved CSVs
+│   │   ├── inference_metrics.py     #   Latency / throughput benchmarking
+│   │   └── results_table.py         #   Aggregate everything into the paper table
+│   └── viz/                         # Qualitative figures
+│       ├── figure_builder.py        #   Retrieval comparison figures
+│       ├── attention_visualizer.py  #   ColPali-style attention overlays
+│       ├── graph_visualizer.py      #   Graph-structure-over-page panels
+│       └── visual_graph_visualizer.py    # Merged visual-attention + graph panels
 │
-├── evaluation.py                # Graph-GT evidence Recall@K (upper bound)
-├── baseline.py                  # Flat OCR/chunk retrieval vs. Graph
-├── colpali_retrieval.py         # Unified model loader (ACTIVE_MODEL env var)
-├── colpali_graph_eval.py        # ColPali page retrieval + graph rerank
-├── colpali_graph_eval_cached.py # Text+graph late interaction (+ alpha sweep)  ★
-├── visual_graph_retrieval.py    # Visual patches ⊕ graph nodes (main method)   ★
-├── colpali_pure_visual_eval.py  # Pure visual-only retrieval baseline
+├── scripts/                         # Standalone setup utilities
+│   ├── download_funsd.py            #   Fetch the FUNSD dataset (not bundled)
+│   └── download_models.py           #   Pre-download all vidore checkpoints
 │
-├── compute_metrics.py           # ANLS, NDCG@5, MRR from saved CSVs
-├── inference_metrics.py         # Latency / throughput benchmarking
-├── results_table.py             # Aggregate everything into the paper table
-├── download_models.py           # Pre-download all vidore checkpoints
-│
-├── figure_builder.py            # Qualitative retrieval figures
-├── attention_visualizer.py      # ColPali-style attention overlays
-├── graph_visualizer.py          # Graph-structure-over-page panels
-├── visual_graph_visualizer.py   # Merged visual-attention + graph panels
-│
-├── scripts/download_funsd.py    # Fetch the FUNSD dataset (not bundled)
-└── outputs/results*, tables*    # Saved numeric results (the paper's numbers)
+└── outputs/results*, tables*        # Saved numeric results (the paper's numbers)
 ```
 
-★ = the two scripts behind the headline results.
+★ = the two modules behind the headline results.
 
 ---
 
@@ -80,13 +86,14 @@ We **shift retrieval from flat chunks to structure-aware subgraphs**. Using Doc2
 
 ```bash
 git clone https://github.com/lodhayush/chunks2graph.git
-cd icdar2026
+cd chunks2graph
 
 python -m venv .venv && source .venv/bin/activate   # optional
-pip install -r requirements.txt
+pip install -e .                                     # installs the package + deps
+# or, without installing: pip install -r requirements.txt
 ```
 
-A CUDA GPU is required for the ColPali/ColQwen experiments. The graph-only scripts (`evaluation.py`, `baseline.py`) run on CPU. All paths default to the repo-relative layout, so every script runs from the repo root without edits.
+A CUDA GPU is required for the ColPali/ColQwen experiments. The graph-only modules (`chunks2graph.eval.evaluation`, `chunks2graph.eval.baseline`) run on CPU. Run everything **from the repo root** — all data/output paths default to the repo-relative layout, and the package resolves whether or not you `pip install -e .`.
 
 ---
 
@@ -127,7 +134,7 @@ export FUNSD_ROOT=/path/to/funsd/dataset
 ### 2. Get the models
 
 ```bash
-python download_models.py    # caches the 4 vidore checkpoints below
+python scripts/download_models.py    # caches the 4 vidore checkpoints below
 ```
 
 | Key (`ACTIVE_MODEL`) | Hugging Face ID          | Backbone        |
@@ -141,29 +148,31 @@ python download_models.py    # caches the 4 vidore checkpoints below
 
 ### 3. Select a model
 
-Every retrieval script reads the active checkpoint from the `ACTIVE_MODEL`
+Every retrieval module reads the active checkpoint from the `ACTIVE_MODEL`
 environment variable (default `colqwen2.5`):
 
 ```bash
-ACTIVE_MODEL=colpali_v1.3 python visual_graph_retrieval.py eval
+ACTIVE_MODEL=colpali_v1.3 python -m chunks2graph.retrieval.visual_graph_retrieval eval
 ```
 
 ### 4. Run the experiments
 
+Modules are run with `python -m` from the repo root:
+
 ```bash
 # Upper bound & baselines (CPU-only, fast)
-python evaluation.py                       # Graph-GT evidence Recall@K
-python baseline.py                         # Flat (OCR/chunk) vs. Graph
+python -m chunks2graph.eval.evaluation                 # Graph-GT evidence Recall@K
+python -m chunks2graph.eval.baseline                   # Flat (OCR/chunk) vs. Graph
 
 # Main method (GPU) — repeat with each ACTIVE_MODEL
-ACTIVE_MODEL=colpali_v1.3 python colpali_graph_eval_cached.py sweep
-ACTIVE_MODEL=colpali_v1.3 python visual_graph_retrieval.py eval
-ACTIVE_MODEL=colpali_v1.3 python visual_graph_retrieval.py sweep
+ACTIVE_MODEL=colpali_v1.3 python -m chunks2graph.retrieval.colpali_graph_eval_cached sweep
+ACTIVE_MODEL=colpali_v1.3 python -m chunks2graph.retrieval.visual_graph_retrieval eval
+ACTIVE_MODEL=colpali_v1.3 python -m chunks2graph.retrieval.visual_graph_retrieval sweep
 
 # Aggregate metrics & final table
-python compute_metrics.py                  # ANLS / NDCG@5 / MRR
-python results_table.py                    # the unified paper table
-python inference_metrics.py                # latency / throughput
+python -m chunks2graph.metrics.compute_metrics         # ANLS / NDCG@5 / MRR
+python -m chunks2graph.metrics.results_table           # the unified paper table
+python -m chunks2graph.metrics.inference_metrics       # latency / throughput
 ```
 
 Results are written to `outputs/results/` (per-query CSVs + summary JSONs). The committed files under `outputs/results*` and `outputs/tables*` are the exact numbers used in the paper.
@@ -171,10 +180,10 @@ Results are written to `outputs/results/` (per-query CSVs + summary JSONs). The 
 ### 5. Qualitative figures (optional)
 
 ```bash
-python visual_graph_visualizer.py          # merged attention + graph panels
-python graph_visualizer.py                 # graph structure over the page
-python attention_visualizer.py generate    # attention-map overlays
-python figure_builder.py                   # retrieval comparison figures
+python -m chunks2graph.viz.visual_graph_visualizer     # merged attention + graph panels
+python -m chunks2graph.viz.graph_visualizer            # graph structure over the page
+python -m chunks2graph.viz.attention_visualizer generate   # attention-map overlays
+python -m chunks2graph.viz.figure_builder              # retrieval comparison figures
 ```
 
 ---

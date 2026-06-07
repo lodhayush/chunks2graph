@@ -8,13 +8,13 @@ from typing import Dict, List, Tuple
 
 from tqdm import tqdm
 
-from funsd_graph_builder import (
+from chunks2graph.graph.funsd_graph_builder import (
     get_all_doc_ids,
     load_graph_funsd,
     select_nodes,
     tokenize,
 )
-from graph_interface import get_kv_pairs, validate_graph
+from chunks2graph.graph.graph_interface import get_kv_pairs, validate_graph
 
 OUTPUT_DIR = "outputs/results"
 os.makedirs(OUTPUT_DIR, exist_ok=True)

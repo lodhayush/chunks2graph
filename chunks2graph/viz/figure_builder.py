@@ -18,17 +18,17 @@ import numpy as np
 from matplotlib.gridspec import GridSpec
 from PIL import Image, ImageDraw, ImageFont
 
-from baseline import select_nodes_flat
-from context_formatter import build_context
-from evaluation import generate_queries_from_kv, is_hit
-from funsd_graph_builder import (
+from chunks2graph.eval.baseline import select_nodes_flat
+from chunks2graph.graph.context_formatter import build_context
+from chunks2graph.eval.evaluation import generate_queries_from_kv, is_hit
+from chunks2graph.graph.funsd_graph_builder import (
     get_all_doc_ids,
     get_image_path,
     load_graph_funsd,
     select_nodes,
     tokenize,
 )
-from graph_interface import get_kv_pairs
+from chunks2graph.graph.graph_interface import get_kv_pairs
 
 OUTPUT_DIR = "outputs/figures"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
@@ -68,7 +68,7 @@ def draw_page_panel(ax, doc_id: str, query: str, graph: dict, split: str = "trai
         import glob
         import json
 
-        from funsd_graph_builder import get_annotation_path
+        from chunks2graph.graph.funsd_graph_builder import get_annotation_path
 
         ann_path = get_annotation_path(doc_id, split)
         with open(ann_path) as f:
@@ -492,7 +492,7 @@ def select_figure_queries(doc_id: str, split: str = EVAL_SPLIT, n: int = 3) -> L
 # ─────────────────────────────────────────────
 
 if __name__ == "__main__":
-    from colpali_retrieval import retrieve_pages
+    from chunks2graph.retrieval.colpali_retrieval import retrieve_pages
 
     print("=" * 55)
     print("Figure Builder — Generating Paper Figures")

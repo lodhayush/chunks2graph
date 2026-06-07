@@ -2,7 +2,7 @@
 
 from typing import List, Optional
 
-from graph_interface import get_kv_pairs, get_node_map
+from chunks2graph.graph.graph_interface import get_kv_pairs, get_node_map
 
 # ─────────────────────────────────────────────
 # CORE: build_context()
@@ -84,7 +84,7 @@ def build_context_from_graph(
         prompt = f"Answer using this context:\n{context}\n\nQ: {query}"
     """
     # Import here to avoid circular imports
-    from funsd_graph_builder import select_nodes
+    from chunks2graph.graph.funsd_graph_builder import select_nodes
 
     retrieved = select_nodes(query, graph, top_k=top_k)
     return build_context(retrieved, style=style)
@@ -163,8 +163,8 @@ def build_prompt(query: str, context: str, system_hint: str = "") -> str:
 # ─────────────────────────────────────────────
 
 if __name__ == "__main__":
-    from funsd_graph_builder import load_graph_funsd, select_nodes
-    from graph_interface import get_kv_pairs
+    from chunks2graph.graph.funsd_graph_builder import load_graph_funsd, select_nodes
+    from chunks2graph.graph.graph_interface import get_kv_pairs
 
     doc_id = "0000971160"
     graph = load_graph_funsd(doc_id)

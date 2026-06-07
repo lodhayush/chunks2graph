@@ -27,10 +27,10 @@ from colpali_engine.models import (
 from PIL import Image
 from tqdm import tqdm
 
-from evaluation import generate_queries_from_kv
-from funsd_graph_builder import get_all_doc_ids as _get_all_doc_ids
-from funsd_graph_builder import load_graph_funsd
-from graph_interface import get_kv_pairs, validate_graph
+from chunks2graph.eval.evaluation import generate_queries_from_kv
+from chunks2graph.graph.funsd_graph_builder import get_all_doc_ids as _get_all_doc_ids
+from chunks2graph.graph.funsd_graph_builder import load_graph_funsd
+from chunks2graph.graph.graph_interface import get_kv_pairs, validate_graph
 
 # ──────────────────────────────────────────────────
 # CONFIG

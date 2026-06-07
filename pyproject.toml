@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chunks2graph"
+version = "1.0.0"
+description = "Training-Free Multimodal Late Interaction for Document Understanding (ICDAR 2026)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Ayush Lodh" },
+    { name = "Souparni Mazumder" },
+    { name = "Sanket Biswas" },
+    { name = "Josep Lladós" },
+    { name = "Nisha Singh Chauhan" },
+]
+keywords = [
+    "document-understanding",
+    "multimodal-retrieval",
+    "late-interaction",
+    "graph-neural-networks",
+    "retrieval-augmented-generation",
+]
+dependencies = [
+    "colpali-engine>=0.3.14",
+    "transformers>=4.49",
+    "torch>=2.2",
+    "torchvision>=0.17",
+    "numpy>=1.26",
+    "Pillow>=10.0",
+    "Levenshtein>=0.25",
+    "matplotlib>=3.7",
+    "tqdm>=4.66",
+]
+
+[project.urls]
+Repository = "https://github.com/lodhayush/chunks2graph"
+
+[tool.setuptools.packages.find]
+include = ["chunks2graph*"]

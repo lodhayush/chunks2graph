@@ -1,0 +1,18 @@
+# Core deps for the From Chunks to Graphs pipeline.
+# Tested on Google Colab (Python 3.12) with the versions noted below.
+
+colpali-engine>=0.3.14   # ColPali / ColQwen multi-vector late-interaction models
+transformers>=4.49        # backbone + processors (Colab used 5.0.0)
+torch>=2.2                # inference engine (Colab used 2.10 + CUDA 12.8)
+torchvision>=0.17
+
+# Data / numerics
+numpy>=1.26
+Pillow>=10.0              # PIL image loading
+Levenshtein>=0.25         # ANLS metric (compute_metrics.py)
+
+# Visualization (figure_builder / *_visualizer scripts)
+matplotlib>=3.7
+
+# Progress bars
+tqdm>=4.66
